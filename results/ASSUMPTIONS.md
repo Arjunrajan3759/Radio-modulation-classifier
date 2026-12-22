@@ -32,3 +32,44 @@ partition membership and keeps the full training scale separate.
   Store the original validation predictions alongside it for the reload test.
 - Keep smoke outputs under artifacts/float/smoke so a short run cannot
   replace the full results or checkpoint.
+
+# Phase 3
+
+- Generated Lean files set `maxRecDepth` and `maxHeartbeats` using
+  `set_option ... in` or at the top of each generated file only. Never
+  set these globally in the lakefile or lean-toolchain.
+- Every generated Proofs file ends with `#print axioms` for each final theorem.
+
+# Phase 4
+
+- Promote the original checkpoint parameters to float64 before folding BN
+  and calibrating hidden scales to reduce floating-point cancellation.
+  T4.1 compares both graphs in this precision on the same seeded sample.
+  T4.4 uses the unchanged float32 validation metrics from Phase 2.
+- Use the Phase 1 training input scale. Calibrate hidden scales using
+  the 99.99th percentile after each hidden block divided by 127. Take
+  up to 8192 seeded, shuffled training examples to limit calibration
+  memory and reduce sensitivity to extreme activation outliers.
+- Use max absolute weight divided by 127 for each folded tensor.
+  Round to nearest with ties to even for inputs, weights, biases and
+  multiplier selection. Choose the largest allowed shift giving a
+  positive INT32 multiplier for the ratio of bias scale to output scale.
+  Hidden requantization uses the specified offset and integer floor.
+- Record completed accumulator maxima separately from maxima over
+  all prefixes including the bias. The final dense layer returns logits
+  directly and therefore has no multiplier or shift.
+- Draw the validation folding probe and test vectors without replacement
+  from their respective partitions with seed 1337. This avoids taking a
+  contiguous block from the class-ordered splits. Layer outputs include
+  pooling for convolution blocks and raw logits for the last layer.
+
+# Phase 5
+
+- Generate the baseline module with `python -m radioproof.cli export-lean`.
+  Keep named neuron lists grouped by layer and convert them to indexed
+  arrays once for inference. The runner uses the compiled model.
+- Emit one JSON object per input with logits and argmax. Include each
+  layer output for the first 50 vectors. The runner's `--smoke` flag
+  limits it to those 50 inputs, 5% of the full vector suite.
+- T5.3 uses `--mutate` to increment one final dense weight in memory.
+  This isolates the effect on a single logit and preserves the files.

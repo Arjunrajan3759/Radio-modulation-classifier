@@ -1,0 +1,48 @@
+{
+  "seed": 1337,
+  "python": "3.13.7",
+  "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "versions": {
+    "numpy": "2.5.5",
+    "torch": "2.16.0+cpu",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "sha256": {
+    "model.json": "2de3dd7ee805eafc365b373c914fe6a8ee6f69deb8f0baa1a93f91b1290eea6b",
+    "test_vectors.json": "05d711f4099dd26479bf0ce5c8451c6b4d8b49825e28dc4b94d3ca118dbdd78f",
+    "Baseline.lean": "c0d4004cb8cc56e12b94dca0fe8549c4ce40efc5efa3c5b133f383415b8e2032"
+  },
+  "gates": {
+    "T5.1": {
+      "vectors": 1000,
+      "logits": 11000,
+      "seconds": 17.487752700002602,
+      "logit_mismatches": 0,
+      "argmax_mismatches": 0
+    },
+    "T5.2": {
+      "vectors": 50,
+      "elements": {
+        "conv1": 102400,
+        "conv2": 51200,
+        "conv3": 25600,
+        "dense1": 1600,
+        "dense2": 550
+      },
+      "total": 181350
+    },
+    "T5.3": {
+      "weight": "dense2[0,3]",
+      "before": -11,
+      "after": -10,
+      "vectors_changed": 784,
+      "logits_changed": 784,
+      "seconds": 32.71386180000263
+    },
+    "T5.4": {
+      "seconds": 1.2681245999992825,
+      "output": "Build completed successfully (19 jobs)."
+    }
+  }
+}

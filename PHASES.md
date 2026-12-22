@@ -36,7 +36,7 @@ Order is chosen to de-risk early: the full train-to-proof pipeline runs on the *
 - **Uncertainty:** medium. Accuracy depends on training details. Report what you get; do not tune to a target.
 
 ## Phase 3 — Lean scaling spike (DECISION POINT)
-- [ ] done
+- [x] done
 - **Goal:** find out whether Lean can check real-size weight data, *before* building on an assumption.
 - **Why first:** this is the highest-uncertainty item. Large array literals and kernel computation over tens of thousands of integers can be very slow or run out of stack.
 - **Tasks:** with **random** INT8 weights (no trained model needed), generate Lean data for the largest layers (512x32 dense, 32x32x5 conv, 32x11 dense) and measure time and memory for each of these options:
@@ -48,7 +48,7 @@ Order is chosen to de-risk early: the full train-to-proof pipeline runs on the *
 - **Exit criterion:** T3.* pass and the human approves the decision.
 
 ## Phase 4 — INT8 export and Python integer reference
-- [ ] done
+- [x] done
 - **Goal:** a frozen numeric contract (SPECS section 6) implemented in pure integer Python.
 - **Tasks:**
   - Fold BN, calibrate scales on train data, quantize weights/biases, compute `M` and `sh` per layer.
@@ -59,7 +59,7 @@ Order is chosen to de-risk early: the full train-to-proof pipeline runs on the *
 - **Decision point:** if PTQ misses the accuracy gate, report and let the human choose between QAT (S2) and accepting a wider tolerance.
 
 ## Phase 5 — Lean inference runner
-- [ ] done
+- [x] done
 - **Goal:** "run it in Lean": a Lean program that reproduces the Python integer reference exactly.
 - **Tasks:**
   - Implement the forward pass in Lean over `Int` (Conv1d, requant, MaxPool, Dense, argmax).

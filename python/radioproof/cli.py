@@ -8,9 +8,21 @@ def main() -> None:
     parser = argparse.ArgumentParser(prog="radioproof")
     parser.add_argument("--smoke", action="store_true", help="request a short run")
     commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("export-lean", help="generate the Lean baseline from the INT8 model")
     for name in ("verify-data", "prepare", "train", "prune", "export", "bounds", "report"):
         commands.add_parser(name)
     args = parser.parse_args()
+    if args.command == "export-lean":
+        from .export import export_lean
+
+        print(export_lean())
+        return
+    if args.command == "export":
+        from .export import export_model
+
+        if not export_model(smoke=args.smoke):
+            raise SystemExit(1)
+        return
     if args.command == "train":
         from .train import train
 

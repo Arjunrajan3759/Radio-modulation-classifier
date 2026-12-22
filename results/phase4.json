@@ -1,0 +1,111 @@
+{
+  "seed": 1337,
+  "smoke": false,
+  "python": "3.13.7",
+  "versions": {
+    "numpy": "2.5.5",
+    "torch": "2.16.0+cpu",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "checkpoint_sha256": "ddaad0d1fd53fe1e5dca0469804abe18c3e3840a158487d416e96d49f049bf72",
+  "split_sha256": "934f7eb0c30032810c97d4621ffa22823aa8a5739a4dd9079b9b3579e160b473",
+  "fold_samples": 1000,
+  "fold_max_abs": 1.9184653865522705e-13,
+  "calibration_samples": 8192,
+  "s_in": 0.00015824650392288298,
+  "hidden_scales": [
+    0.030135148174597375,
+    0.03064076028961679,
+    0.06594081073100026,
+    0.4378059667707229
+  ],
+  "layers": {
+    "conv1": {
+      "input": 0.00015824650392288298,
+      "weight": 0.8835640982697275,
+      "bias": 0.000139820929542959,
+      "requant": {
+        "M": 1275377318,
+        "sh": 38
+      },
+      "max_abs_prefix": 55021,
+      "max_abs_acc": 55021
+    },
+    "conv2": {
+      "input": 0.030135148174597375,
+      "weight": 0.0032000155368878394,
+      "bias": 9.643294236512882e-05,
+      "requant": {
+        "M": 1730197626,
+        "sh": 39
+      },
+      "max_abs_prefix": 134601,
+      "max_abs_acc": 134601
+    },
+    "conv3": {
+      "input": 0.03064076028961679,
+      "weight": 0.010650573775343368,
+      "bias": 0.000326341677997175,
+      "requant": {
+        "M": 1360373286,
+        "sh": 38
+      },
+      "max_abs_prefix": 42159,
+      "max_abs_acc": 37849
+    },
+    "dense1": {
+      "input": 0.06594081073100026,
+      "weight": 0.010920145380215383,
+      "bias": 0.0007200832396717894,
+      "requant": {
+        "M": 1808426461,
+        "sh": 40
+      },
+      "max_abs_prefix": 151928,
+      "max_abs_acc": 126793
+    },
+    "dense2": {
+      "input": 0.4378059667707229,
+      "weight": 0.009184434657960426,
+      "bias": 0.004021000294670898,
+      "requant": null,
+      "max_abs_prefix": 19504,
+      "max_abs_acc": 18428
+    }
+  },
+  "float_val": {
+    "P": 0.8246818181818182,
+    "overall": 0.5583181818181818
+  },
+  "int8_val": {
+    "P": 0.823,
+    "overall": 0.5556136363636364,
+    "samples": 44000,
+    "P_samples": 22000,
+    "correct": 24447,
+    "P_correct": 18106
+  },
+  "delta_pts": {
+    "P": -0.16818181818182287,
+    "overall": -0.27045454545454595
+  },
+  "T4_4": true,
+  "wrapped_val": {
+    "P": 0.823,
+    "overall": 0.5556136363636364,
+    "samples": 44000,
+    "P_samples": 22000,
+    "correct": 24447,
+    "P_correct": 18106
+  },
+  "mismatches": {
+    "conv1": 0,
+    "conv2": 0,
+    "conv3": 0,
+    "dense1": 0,
+    "dense2": 0
+  },
+  "vectors": 1000,
+  "activation_vectors": 50
+}
