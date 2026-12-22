@@ -27,7 +27,7 @@ Order is chosen to de-risk early: the full train-to-proof pipeline runs on the *
 - **Exit criterion:** T1.* pass.
 
 ## Phase 2 — Float baseline CNN
-- [ ] done
+- [x] done
 - **Goal:** a trained baseline and the reference metric P0.
 - **Tasks:**
   - Implement the SPECS section 4 model; train on CPU. Time one epoch first; set epoch count so total training is reasonable (stop and ask the human if one epoch exceeds 10 minutes).

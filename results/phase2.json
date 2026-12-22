@@ -1,0 +1,46 @@
+{
+  "seed": 1337,
+  "python": "3.13.7",
+  "versions": {
+    "numpy": "2.5.5",
+    "torch": "2.16.0+cpu",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "split_sha256": "934f7eb0c30032810c97d4621ffa22823aa8a5739a4dd9079b9b3579e160b473",
+  "checkpoint_sha256": "ddaad0d1fd53fe1e5dca0469804abe18c3e3840a158487d416e96d49f049bf72",
+  "device": "cpu",
+  "threads": 4,
+  "epochs": 24,
+  "best_epoch": 23,
+  "batch_size": 256,
+  "gates": {
+    "T2.1": {
+      "parameters": 25579
+    },
+    "T2.2": {
+      "first_seconds": 21.654802600001858,
+      "max_seconds": 31.47800499999721,
+      "total_seconds": 591.4204256000012
+    },
+    "T2.3": {
+      "val_overall": 0.5583181818181818,
+      "val_18_db": 0.8222727272727273
+    },
+    "T2.4": {
+      "snr_rows": 20,
+      "matrix_samples": 2200,
+      "checkpoint_bytes": 109450
+    },
+    "T2.5": {
+      "val_P0": 0.8246818181818182,
+      "val_overall": 0.5583181818181818,
+      "test_P": 0.8248181818181818,
+      "test_overall": 0.5588636363636363
+    },
+    "T2.6": {
+      "predictions": 44000,
+      "mismatches": 0
+    }
+  }
+}
