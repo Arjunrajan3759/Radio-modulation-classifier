@@ -11,6 +11,11 @@ def main() -> None:
     for name in ("verify-data", "prepare", "train", "prune", "export", "bounds", "report"):
         commands.add_parser(name)
     args = parser.parse_args()
+    if args.command == "prepare":
+        from .data import prepare_data
+
+        print(json.dumps(prepare_data(smoke=args.smoke), indent=2))
+        return
     if args.command == "verify-data":
         from .data import verify_data
 

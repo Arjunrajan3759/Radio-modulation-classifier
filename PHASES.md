@@ -17,7 +17,7 @@ Order is chosen to de-risk early: the full train-to-proof pipeline runs on the *
 - **Exit criterion:** T0.* pass.
 
 ## Phase 1 — Data pipeline and splits
-- [ ] done
+- [x] done
 - **Goal:** one deterministic, leak-free dataset representation.
 - **Tasks:**
   - Convert the pickle once to `data/processed/rml2016a.npz` (float32 `X`, int `y`, int `snr`).
