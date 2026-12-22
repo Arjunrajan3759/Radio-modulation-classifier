@@ -78,7 +78,7 @@ Order is chosen to de-risk early: the full train-to-proof pipeline runs on the *
 - **Exit criterion:** T6.* pass. This is the minimum viable deliverable.
 
 ## Phase 7 — Structured pruning loop
-- [ ] done
+- [x] done
 - **Goal:** the pruning trajectory and the selected "smallest found" model.
 - **Tasks:** implement SPECS section 5; physically rebuild after each step; log every step; save a float checkpoint per step.
 - **Exit criterion:** T7.* pass.

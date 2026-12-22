@@ -32,8 +32,8 @@ def save_checkpoint(model, path):
 
 
 def load_checkpoint(path):
-    model = build_model()
     with np.load(path, allow_pickle=False) as state:
+        model = build_model([state[f"{i}.weight"].shape[0] for i in (0, 4, 8, 13)])
         model.load_state_dict({k: torch.from_numpy(state[k]) for k in state.files})
     return model.eval()
 

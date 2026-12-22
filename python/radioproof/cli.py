@@ -12,6 +12,11 @@ def main() -> None:
     for name in ("verify-data", "prepare", "train", "prune", "export", "bounds", "report"):
         commands.add_parser(name)
     args = parser.parse_args()
+    if args.command == "prune":
+        from .prune import prune
+
+        prune(smoke=args.smoke)
+        return
     if args.command == "bounds":
         from .bounds import generate_proofs
 

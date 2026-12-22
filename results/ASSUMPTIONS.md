@@ -89,3 +89,24 @@ partition membership and keeps the full training scale separate.
 - For T6.9, deliberately corrupt one zero coefficient beyond the INT8
   range in a separate Lean definition and an in-memory Python copy.
   This is a rejection test for the width checker, not an exportable model.
+
+# Phase 7
+
+- Rank each layer independently by the L1 norm of each output's current
+  weights. Use stable sorting for ties and preserve the original order
+  of retained units. Slice the classifier's input columns only. All
+  eleven output classes participate in fine-tuning.
+- Compare the masked and rebuilt graphs before fine-tuning on the same
+  seeded 1024 validation examples. Use float64 copies to isolate indexing
+  errors from float32 reduction order. Train and score in float32.
+- Use the Phase 2 batch size and a fresh Adam optimizer per attempt.
+  Schedule the cosine decay per update from 0.001 to 0.0001. For a retry,
+  restore the pre-fine-tuning pruned weights and training shuffle state.
+  Ten epochs replace the three-epoch attempt. Log both validation scores.
+- Count each architecture once, using the final attempt's checkpoint
+  and metrics. Include the baseline and the terminal rejected point.
+  Freeze selection before reporting test metrics for each checkpoint.
+  Smoke mode uses the isolated smaller dataset and a single one-epoch step.
+- MACs per input count every convolution kernel coefficient at every
+  pre-pooling position (including padded positions) and every dense weight.
+  Count trainable parameters including biases and BN affine parameters.
