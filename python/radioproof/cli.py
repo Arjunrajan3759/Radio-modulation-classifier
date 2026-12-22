@@ -1,6 +1,7 @@
 """Command-line entry point for RadioProof."""
 
 import argparse
+import json
 
 
 def main() -> None:
@@ -9,7 +10,15 @@ def main() -> None:
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ("verify-data", "prepare", "train", "prune", "export", "bounds", "report"):
         commands.add_parser(name)
-    parser.parse_args()
+    args = parser.parse_args()
+    if args.command == "verify-data":
+        from .data import verify_data
+
+        summary = verify_data()
+        print(json.dumps(summary, indent=2))
+        if not summary["valid"]:
+            raise SystemExit(1)
+        return
     print("not implemented yet")
     raise SystemExit(2)
 

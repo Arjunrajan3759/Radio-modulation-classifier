@@ -1,0 +1,82 @@
+{
+  "seed": 1337,
+  "gates": {
+    "T0.1": {
+      "python": "3.13.7",
+      "versions": {
+        "numpy": "2.5.5",
+        "torch": "2.16.0+cpu",
+        "matplotlib": "3.11.2",
+        "pytest": "9.2.0"
+      },
+      "cuda_available": false
+    },
+    "T0.2": {
+      "toolchain": "leanprover/lean4:v4.37.1",
+      "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+      "build": "Build completed successfully (22 jobs)."
+    },
+    "T0.3": {
+      "key_count": 220,
+      "modulations": [
+        "8PSK",
+        "AM-DSB",
+        "AM-SSB",
+        "BPSK",
+        "CPFSK",
+        "GFSK",
+        "PAM4",
+        "QAM16",
+        "QAM64",
+        "QPSK",
+        "WBFM"
+      ],
+      "snrs_db": [
+        -20,
+        -18,
+        -16,
+        -14,
+        -12,
+        -10,
+        -8,
+        -6,
+        -4,
+        -2,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+      ],
+      "shapes": [
+        [
+          1000,
+          2,
+          128
+        ]
+      ],
+      "dtypes": [
+        "float32"
+      ],
+      "samples": 220000,
+      "nan_count": 0,
+      "inf_count": 0,
+      "valid": true
+    },
+    "T0.4": {
+      "ignored": [
+        ".gitignore:2:*.pkl\tRML2016.10a_dict.pkl",
+        ".gitignore:3:data/processed/\tdata/processed/probe",
+        ".gitignore:4:artifacts/\tartifacts/probe",
+        ".gitignore:10:lean/.lake/\tlean/.lake/probe",
+        ".gitignore:5:.venv/\t.venv/probe"
+      ],
+      "data_status": ""
+    }
+  }
+}

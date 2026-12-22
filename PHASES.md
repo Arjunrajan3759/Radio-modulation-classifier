@@ -7,7 +7,7 @@ Order is chosen to de-risk early: the full train-to-proof pipeline runs on the *
 ---
 
 ## Phase 0 — Environment and baseline validation
-- [ ] done
+- [x] done
 - **Goal:** prove the toolchain and the dataset work before writing any project logic.
 - **Tasks:**
   - Create `python/` package skeleton `radioproof`, a venv, and pinned `requirements.txt` (numpy, torch CPU, matplotlib, pytest). No CUDA.
