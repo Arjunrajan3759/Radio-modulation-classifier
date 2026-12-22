@@ -1,0 +1,15 @@
+"""Shared RadioProof settings from SPECS.md."""
+
+from pathlib import Path
+
+SEED = 1337
+SPLIT = (600, 200, 200)
+PRUNE_TOLERANCE_PTS = 3.0
+PRUNE_STEP_FRACTION = 0.10
+MIN_UNITS = 4
+INT8_MIN = -128
+INT8_MAX = 127
+WEIGHT_BOX = (-127, 127)
+INPUT_BOX = (INT8_MIN, INT8_MAX)
+HIDDEN_BOX = (0, INT8_MAX)
+RML_PKL = Path("RML2016.10a_dict.pkl")

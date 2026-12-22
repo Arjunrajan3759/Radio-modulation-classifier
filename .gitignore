@@ -1,0 +1,17 @@
+RML2016.10a_dict.pkl
+*.pkl
+data/processed/
+artifacts/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.lake/
+lean/.lake/
+lean/build/
+results/**/*.pt
+*.npz
+.idea/
+.vscode/
+.DS_Store
+*.egg-info/
