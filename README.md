@@ -2,8 +2,6 @@
 
 A small radio-modulation classifier, pruned and quantized to INT8, executed in Lean 4, with a machine-checked proof that its multiply-accumulate sums cannot overflow.
 
-> **Status: in progress.** Sections marked `TBD` are filled in Phase 9 from `results/*.json` only. Nothing here is a result until a script wrote it.
-
 ## What this project does
 
 1. Trains a 1D CNN on [RadioML 2016.10a](https://www.deepsig.ai/datasets) (11 modulation types, SNR from -20 to +18 dB; synthetic data).
@@ -18,43 +16,84 @@ With INT8 x INT8 products and fan-in of at most 512, INT32 has a huge margin. Th
 
 ## Results
 
-`TBD` — filled in Phase 9.
+P is top-1 accuracy on synthetic examples at SNR ≥ 0 dB. Selection uses float validation P.
 
-| Item | Value |
-|---|---|
-| Baseline val / test accuracy at SNR >= 0 dB | TBD |
-| Smallest network found (within 3 pts) | TBD |
-| Parameters: baseline to selected | TBD |
-| Proven minimum accumulator width per layer (baseline) | TBD |
-| Proven minimum accumulator width per layer (selected) | TBD |
-| Lean build time for the proofs | TBD |
+| Model | Parameters | MACs per input | Float validation P | Float test P | INT8 validation P |
+|---|---:|---:|---:|---:|---:|
+| Baseline | 25,579 | 483,680 | 82.47% | 82.48% | 82.30% |
+| Smallest found (step 7) | 4,470 | 89,791 | 80.76% | 80.75% | 80.34% |
+
+The selected model uses 82.52% fewer parameters and 81.44% fewer MACs per input.
+
+| Signed bits per layer | Conv1 | Conv2 | Conv3 | Dense1 | Dense2 |
+|---|---:|---:|---:|---:|---:|
+| Baseline, proven | 18 | 20 | 19 | 21 | 18 |
+| Baseline, observed on validation | 17 | 19 | 17 | 19 | 16 |
+| Selected, proven | 18 | 20 | 18 | 21 | 17 |
+| Selected, observed on validation | 18 | 18 | 17 | 19 | 16 |
+
+Across 9 checkpoints, the longest clean Lean build took 118.96 seconds. Python and Lean agreed on all 99,000 logits across these runs.
+
+[All checkpoints](results/trajectory.csv) · [Accuracy](results/params_vs_val_p.png) · [Proven widths](results/proven_width_vs_channels.png) · [Observed widths](results/observed_vs_proven.png)
 
 ## What "proved" means here
 
-| Component | Status |
+| Component | Evidence or assumption |
 |---|---|
-| Generic bound theorems (any weights) | proved in Lean |
-| Per-model "no overflow" theorems | proved in Lean (kernel-checked) |
-| Lean forward pass equals Python integer reference | tested on 1000 vectors, not proved |
-| Python-to-Lean weight export | tested, not proved |
-| Training, pruning, quantization code | tested, not proved |
+| Lean kernel and core library | Trusted |
+| Generic bounds and per-model prefix safety | Kernel-checked proofs |
+| Inputs to each dot product | First layer [-128, 127], later layers [0, 127] |
+| Lean inference and Python weight export | Tested against the integer reference on 1000 vectors per model. Export remains trusted. |
+| Training, pruning, calibration and quantization | Trusted code with empirical tests |
+| Floating-point behavior | Outside the proof |
 
-Assumptions and limits:
-- The bound holds for all inputs in the INT8 box (layer 1) and the [0, 127] box (hidden layers). Deeper layers' bounds can be looser than what real data produces; the repo reports observed versus proven widths.
-- The model is "smallest found" by this pruning procedure, not a proven minimum.
-- The proof says nothing about accuracy or floating-point behavior.
-- RadioML 2016.10a is synthetic; results do not transfer automatically to real radio signals.
+The proof starts at the bias and includes every partial sum. The boxes allow combinations that may never occur together in a real activation tensor. Observed widths therefore describe validation data only. The widths above are the smallest signed widths certified by the box checker.
+
+“Smallest found” refers to the checkpoints visited by this pruning procedure. The terminal rejected checkpoint is included in the plots. Accuracy on synthetic data does not establish accuracy on real radio signals.
 
 ## Reproduce
 
-`TBD` — final commands added in Phase 9 (each stage has a `--smoke` mode).
+Use Windows PowerShell, Git, CPU Python 3.13.7 and elan with the toolchain pinned in `lean/lean-toolchain`. From a fresh checkout, place the trusted DeepSig file `RML2016.10a_dict.pkl` in the repository root. Pickle can execute code. Obtain the dataset separately and follow its license.
 
-Requirements: Windows or Linux, Python 3.10+, Lean 4 (via elan), CPU only. The dataset is not included; download RadioML 2016.10a yourself and place `RML2016.10a_dict.pkl` in the project root. Note the dataset's license terms.
+### Smoke run
+
+The initial integrity check reads the whole dataset. Preparation retains five percent of each split. Training and fine-tuning each run for one epoch. The Lean builds check the smoke baseline and a pruned model in isolation. The synthetic scaling experiment is a separate design study. Its recorded evidence is checked by the test suite.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt -e .
+if ($LASTEXITCODE) { throw "Installation failed" }
+$env:Path = "$HOME\.elan\bin;$env:Path"
+foreach ($stage in 'verify-data','prepare','train','export','export-lean','bounds','prune','trajectory') {
+    .\.venv\Scripts\python.exe -m radioproof.cli --smoke $stage
+    if ($LASTEXITCODE) { throw "Failed $stage" }
+}
+.\.venv\Scripts\python.exe -m radioproof.cli --smoke report
+```
+
+Inspect `artifacts/int8/smoke/report.json`. Smoke accuracy is excluded from model selection and published results.
+
+### Full run
+
+After the smoke run, use the same environment. Full training and pruning replace local checkpoints and measurements. The training schedule depends on CPU timing, so a new run may produce different results. Review any changed numbers against the generated reports before updating the tables.
+
+```powershell
+foreach ($stage in 'prepare','train','export','export-lean','bounds','prune','trajectory') {
+    .\.venv\Scripts\python.exe -m radioproof.cli $stage
+    if ($LASTEXITCODE) { throw "Failed $stage" }
+}
+.\.venv\Scripts\python.exe -m pytest
+Push-Location lean
+try { lake build } finally { Pop-Location }
+.\.venv\Scripts\python.exe -m radioproof.cli report
+```
+
+The report command checks the published tables, claims and repository contents. The full trajectory compiles each checkpoint in a separate clean Lean project. The top-level Lake target builds the baseline.
 
 ## Repository map
 
-See [ARCH.md](ARCH.md). Specs: [SPECS.md](SPECS.md). Plan: [PHASES.md](PHASES.md). Tests: [TESTS.md](TESTS.md).
+See the [architecture](ARCH.md), [specification](SPECS.md), [phase plan](PHASES.md) and [acceptance tests](TESTS.md).
 
 ## Acknowledgments
 
-RadioML dataset by DeepSig (O'Shea and West). Lean 4 by the Lean FRO and community.
+DeepSig and the RadioML authors O'Shea and West provided the dataset. The Lean FRO and community develop Lean.

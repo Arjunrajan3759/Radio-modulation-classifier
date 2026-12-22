@@ -123,3 +123,21 @@ partition membership and keeps the full training scale separate.
   Build each model and its layer proofs in an isolated copy with fresh Lake
   output to measure the full per-model budget and preserve baseline imports.
   Smoke runs use separate artifacts and do not contribute to the results.
+
+## Phase 9
+
+- A fresh local Git clone supplies the tracked project. Apply pending source
+  and README changes there because the user reserves commits for manual review.
+  Use a new virtual environment and the same trusted local dataset via a hard
+  link. No weights, processed data or Lake caches are copied.
+- The smoke commands cover the operational pipeline. Data inspection still
+  checks the complete input before sampling. The synthetic scaling study is a
+  design decision with saved evidence checked in the full suite. Smoke builds
+  exercise the approved kernel checker on the baseline and one pruning step.
+- Treat the opening sentence and the numbered project description as the
+  existing claims section. Map training and pruning to C1, integer conversion
+  and execution to C2, and safety and widths to C3 and C4. Freeze the wording
+  of identifiers and list labels and compare measurements to the phase JSON.
+- T9.4 runs outside pytest to avoid invoking the suite recursively. The
+  in-suite smoke check binds the fresh-clone report to the README commands
+  and source files with normalized line endings across Windows checkouts.

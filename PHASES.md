@@ -91,7 +91,7 @@ Order is chosen to de-risk early: the full train-to-proof pipeline runs on the *
 - **Exit criterion:** T8.* pass.
 
 ## Phase 9 — Integration, testing, documentation
-- [ ] done
+- [x] done
 - **Goal:** a repo a stranger can clone and reproduce.
 - **Tasks:** `--smoke` modes for every stage (5% data, 1 epoch); clean-clone reproduction; fill README results **only** from `results/*.json`; claim audit against SPECS section 1; final `pytest` + `lake build`.
 - **Exit criterion:** T9.* pass.

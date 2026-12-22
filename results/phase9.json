@@ -1,0 +1,107 @@
+{
+  "seed": 1337,
+  "python": "3.13.7",
+  "versions": {
+    "torch": "2.16.0+cpu",
+    "numpy": "2.5.5",
+    "pytest": "9.2.0",
+    "matplotlib": "3.11.2"
+  },
+  "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "gates": {
+    "T9.1": {
+      "seed": 1337,
+      "versions": {
+        "numpy": "2.5.5",
+        "torch": "2.16.0+cpu",
+        "matplotlib": "3.11.2",
+        "pytest": "9.2.0"
+      },
+      "python": "3.13.7",
+      "sizes": {
+        "train": 6600,
+        "val": 2200,
+        "test": 2200
+      },
+      "epochs": 1,
+      "models": {
+        "SmokeBaseline": {
+          "vectors": 1000,
+          "build_seconds": 49.2452145999996,
+          "lean_widths": {
+            "conv1": 19,
+            "conv2": 21,
+            "conv3": 20,
+            "dense1": 22,
+            "dense2": 18
+          },
+          "logit_mismatches": 0,
+          "argmax_mismatches": 0
+        },
+        "Step01": {
+          "vectors": 1000,
+          "build_seconds": 31.316851599993242,
+          "lean_widths": {
+            "conv1": 18,
+            "conv2": 21,
+            "conv3": 20,
+            "dense1": 22,
+            "dense2": 18
+          },
+          "logit_mismatches": 0,
+          "argmax_mismatches": 0
+        }
+      },
+      "commands": "python -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt -e .\nif ($LASTEXITCODE) { throw \"Installation failed\" }\n$env:Path = \"$HOME\\.elan\\bin;$env:Path\"\nforeach ($stage in 'verify-data','prepare','train','export','export-lean','bounds','prune','trajectory') {\n    .\\.venv\\Scripts\\python.exe -m radioproof.cli --smoke $stage\n    if ($LASTEXITCODE) { throw \"Failed $stage\" }\n}\n.\\.venv\\Scripts\\python.exe -m radioproof.cli --smoke report\n",
+      "sources": {
+        "python/radioproof/__init__.py": "4a15d00558f2892387c684094b606f346dfde56e0a65fa8cc59581011d0c66b1",
+        "python/radioproof/bounds.py": "7088b9964173e7fb541338646fb80ff73525acd8436dfd74d7ddc5f7147b5976",
+        "python/radioproof/cli.py": "d437616955aeb25fe89a54d741cce0aef021ffe37c54a40b092071aaddc0bbb6",
+        "python/radioproof/config.py": "5bdd3b9052999a0aad28c8d4094f535ee32fa8a5561635e1ce3fd3dadb393fa6",
+        "python/radioproof/data.py": "fd6d00b52b6ed32e5e9b8099f33feeec590ee05c8848d3eef2c4da60e00a6869",
+        "python/radioproof/export.py": "cc1c28b1bac3bb1e32d983239a0acaf9f1fb4733fb794f95c2d77f1bd459ea6e",
+        "python/radioproof/intref.py": "804174076f3b45df5b0cf22c8ba6a6150fc7f440468504db8c51c487eafc88ca",
+        "python/radioproof/model.py": "5485441daf1d40e8881095221f2b6b47a337137d1932574de4f43718deaf475e",
+        "python/radioproof/plots.py": "972fc89a2903393b84a1134b13fab22711fb998bb541dbadfa04ba070fd2e07e",
+        "python/radioproof/prune.py": "ff1ce6c604546f610a8b5c54070515213728e39cad7d02c6cba64a16c7e73724",
+        "python/radioproof/quant.py": "0d0d0f34d54760e673010a8e497e1819766fb09252680349f0a6b28cd54d446d",
+        "python/radioproof/report.py": "1651953370cd7ea2597811b31058fca24dedde42c1ef8b1079327b8e88649678",
+        "python/radioproof/train.py": "78e34ec6d05fe900381d07fe5dbc9f939fc8ec141e45d7dac0740265498869eb",
+        "python/radioproof/trajectory.py": "c1c4fdbb1c70b4049a1b3b5ba8610841b47716f460877bd719f9c6b8e37ff14c",
+        "lean/RadioProof/Bounds.lean": "6b43899406b7db410507cac3a8356bd6b92d83d46b8dd72777d48368b6b676a4",
+        "lean/RadioProof/Check.lean": "6a43bd3b8c5ffde6b86c4fa829b2a00d76ad72bbdaab1c6eb254dbc3e24d39e6",
+        "lean/RadioProof/Defs.lean": "7ed0811e4d95280d6faf5550b219320afd31e7865288ec2e0fe843f8456f4906",
+        "lean/RadioProof/Net.lean": "83d226243790f102e3997faace6806b9746926424d0e0ef1f116f606942320e5",
+        "lean/Main.lean": "9d8f3561c101aa18d4a73d661399c57ae25eff0ca1dcfeb92baaca6bb4246cb5",
+        "lean/RadioProof.lean": "a05aaa690e12e6276332da53d8fc3973d32fd7b298f9b1cd5465abfcdf60fd9b",
+        "lean/lean-toolchain": "8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205",
+        "lean/lakefile.lean": "4fcec8849855ab03e80be74f19d091f360fb87dc29a0be70b7ad213eff67c775",
+        "requirements.txt": "618bea6cac4513b488d8e7b6e72c8f139f42258ed1601b889ce4aa8fb81b15f8",
+        "pyproject.toml": "30982b82d9182b5a032c5a6bb864fc503af18e0171aef84e23dd03c4bf758c9f"
+      },
+      "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)"
+    },
+    "T9.2": {
+      "numeric_tokens": 75
+    },
+    "T9.3": {
+      "A small radio-modulation classifier, pruned and quantized to INT8, executed in Lean 4, with a machine-checked proof that its multiply-accumulate sums cannot overflow.": "C3",
+      "1. Trains a 1D CNN on [RadioML 2016.10a](https://www.deepsig.ai/datasets) (11 modulation types, SNR from -20 to +18 dB; synthetic data).": "C1",
+      "2. Prunes whole filters and neurons, retraining after each step, until validation accuracy at SNR >= 0 dB drops more than 3 points below the baseline.": "C1",
+      "3. Quantizes the networks to INT8 with a fixed integer arithmetic contract.": "C2",
+      "4. Runs the INT8 network in Lean 4 and checks it matches a Python integer reference bit for bit.": "C2",
+      "5. Proves in Lean that for **every** INT8 input, every partial sum in every MAC stays inside the accumulator range, and reports the **smallest accumulator width** that can be proven safe for each layer.": "C3/C4"
+    },
+    "T9.4": {
+      "passed": 56,
+      "seconds": 114.11,
+      "pytest": "============================= test session starts =============================\nplatform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0\nrootdir: C:\\Users\\91961\\Desktop\\LEAN_Proj\nconfigfile: pyproject.toml\ncollected 56 items\n\npython\\tests\\phase0\\test_phase0.py ....                                  [  7%]\npython\\tests\\phase1\\test_phase1.py ......                                [ 17%]\npython\\tests\\phase2\\test_phase2.py ......                                [ 28%]\npython\\tests\\phase3\\test_phase3.py ....                                  [ 35%]\npython\\tests\\phase4\\test_phase4.py .......                               [ 48%]\npython\\tests\\phase5\\test_phase5.py ....                                  [ 55%]\npython\\tests\\phase6\\test_phase6.py ..........                            [ 73%]\npython\\tests\\phase7\\test_phase7.py .......                               [ 85%]\npython\\tests\\phase8\\test_phase8.py ....                                  [ 92%]\npython\\tests\\phase9\\test_phase9.py ....                                  [100%]\n\n======================= 56 passed in 114.11s (0:01:54) ========================\n",
+      "lake": "\u2139 [13/26] Replayed RadioProof.Proofs.Baseline\ninfo: RadioProof/Proofs/Baseline.lean:30:0: WIDTH conv1 18\ninfo: RadioProof/Proofs/Baseline.lean:52:0: WIDTH conv2 20\ninfo: RadioProof/Proofs/Baseline.lean:74:0: WIDTH conv3 19\ninfo: RadioProof/Proofs/Baseline.lean:96:0: WIDTH dense1 21\ninfo: RadioProof/Proofs/Baseline.lean:114:0: WIDTH dense2 18\ninfo: RadioProof/Proofs/Baseline.lean:134:0: 'RadioProof.term_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:135:0: 'RadioProof.prefix_sum_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:136:0: 'RadioProof.prefix_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:137:0: 'RadioProof.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:138:0: 'RadioProof.interval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:139:0: 'RadioProof.layer_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:140:0: 'RadioProof.requant_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:141:0: 'RadioProof.Baseline.layer1_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:142:0: 'RadioProof.Baseline.layer1_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:143:0: 'RadioProof.Baseline.layer1_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:144:0: 'RadioProof.Baseline.layer1_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:145:0: 'RadioProof.Baseline.layer1_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:146:0: 'RadioProof.Baseline.layer2_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:147:0: 'RadioProof.Baseline.layer2_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:148:0: 'RadioProof.Baseline.layer2_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:149:0: 'RadioProof.Baseline.layer2_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:150:0: 'RadioProof.Baseline.layer2_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:151:0: 'RadioProof.Baseline.layer3_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:152:0: 'RadioProof.Baseline.layer3_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:153:0: 'RadioProof.Baseline.layer3_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:154:0: 'RadioProof.Baseline.layer3_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:155:0: 'RadioProof.Baseline.layer3_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:156:0: 'RadioProof.Baseline.layer4_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:157:0: 'RadioProof.Baseline.layer4_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:158:0: 'RadioProof.Baseline.layer4_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:159:0: 'RadioProof.Baseline.layer4_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:160:0: 'RadioProof.Baseline.layer4_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:161:0: 'RadioProof.Baseline.layer5_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:162:0: 'RadioProof.Baseline.layer5_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:163:0: 'RadioProof.Baseline.layer5_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:164:0: 'RadioProof.Baseline.layer5_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:165:0: 'RadioProof.Baseline.layer1_witness' depends on axioms: [propext, Classical.choice]\ninfo: RadioProof/Proofs/Baseline.lean:166:0: 'RadioProof.Baseline.layer3_tamper_rejected' does not depend on any axioms\nBuild completed successfully (26 jobs).\n"
+    },
+    "T9.5": {
+      "tracked": 104,
+      "largest_bytes": 138917,
+      "datasets": 0
+    }
+  }
+}

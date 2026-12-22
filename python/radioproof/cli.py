@@ -14,6 +14,25 @@ def main() -> None:
     for name in ("verify-data", "prepare", "train", "prune", "export", "bounds", "report"):
         commands.add_parser(name)
     args = parser.parse_args()
+    if args.command == "report":
+        from .report import report
+
+        print(json.dumps(report(smoke=args.smoke), indent=2))
+        return
+    if args.smoke and args.command in ("export-lean", "bounds"):
+        from .trajectory import sources, verify
+
+        row = {"step": 0, "channels": [32] * 4, "smoke": True}
+        path, source = next(iter(sources(row).items()))
+        if args.command == "export-lean":
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(source, encoding="utf-8", newline="\n")
+            print(path)
+        else:
+            if path.read_text(encoding="utf-8") != source:
+                raise ValueError("Regenerate the smoke model with --smoke export-lean")
+            print(json.dumps(verify(row)["lean_widths"]))
+        return
     if args.command == "trajectory":
         from .trajectory import run_trajectory, summarize
 
@@ -63,8 +82,7 @@ def main() -> None:
         if not summary["valid"]:
             raise SystemExit(1)
         return
-    print("not implemented yet")
-    raise SystemExit(2)
+    parser.error("unknown command")
 
 
 if __name__ == "__main__":

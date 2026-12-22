@@ -121,7 +121,7 @@ def export_model(*, smoke=False, point=None):
         "layers": {name: {**params, "requant": layer.get("requant")}
                    for name, params, layer in zip(NAMES, scales, layers)},
     }
-    metrics, observed, reference, _ = validate(layers, loaders["val"], scale, signed=point is not None)
+    metrics, observed, reference, _ = validate(layers, loaders["val"], scale, signed=smoke or point is not None)
     for name, values in observed.items():
         report["layers"][name].update(values)
     float_val = {"P": baseline["val_P0"], "overall": baseline["val_overall"]}

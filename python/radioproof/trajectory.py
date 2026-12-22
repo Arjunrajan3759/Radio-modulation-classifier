@@ -30,6 +30,8 @@ def digest(path):
 
 
 def location(row):
+    if row.get("smoke") and not row["step"]:
+        return INT8 / "smoke", "SmokeBaseline"
     module = f"Step{row['step']:02d}" if row["step"] else "Baseline"
     root = INT8 / "smoke" if row.get("smoke") else INT8
     return root / Path(row["checkpoint"]).stem, module
@@ -118,7 +120,8 @@ def audit(log, module):
 
 def verify(row):
     folder, module = location(row)
-    val = read(folder / "validation.json")
+    validation = folder / ("phase4.json" if module == "SmokeBaseline" else "validation.json")
+    val = read(validation)
     if ((not val["T4_4"] and not row.get("smoke")) or val.get("vectors") != 1000
             or any(val["mismatches"].values())):
         raise ValueError(f"Missing or failed Phase 4 checks for {module}")
@@ -134,7 +137,7 @@ def verify(row):
         limits["observed_bits"] = signed_width(low, high)
         if not (limits["lo"] <= low <= high <= limits["hi"] and limits["observed_bits"] <= widths[name]):
             raise ValueError(f"Observed prefix outside proof: {module} {name}")
-    paths = [*sources(row), folder / "model.json", folder / "test_vectors.json", folder / "validation.json"]
+    paths = [*sources(row), folder / "model.json", folder / "test_vectors.json", validation]
     result.update(step=row["step"], seed=SEED, versions=val["versions"], python=platform.python_version(),
                   lean=subprocess.check_output(["lean", "--version"], cwd=LEAN, text=True).strip(),
                   bounds=bounds, lean_widths=widths, validation=val,
