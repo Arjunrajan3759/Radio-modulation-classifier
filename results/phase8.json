@@ -1,0 +1,3161 @@
+{
+  "seed": 1337,
+  "python": "3.13.7",
+  "versions": {
+    "numpy": "2.5.5",
+    "torch": "2.16.0+cpu",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "selected_step": 7,
+  "models": [
+    {
+      "build_seconds": 72.33753109999816,
+      "build_log": "\u2714 [4/26] Built RadioProof.Defs (879ms)\n\u2714 [6/26] Built RadioProof.Check (852ms)\n\u2714 [8/26] Built RadioProof.Defs:c.o (420ms)\n\u2714 [9/26] Built RadioProof.Check:c.o (456ms)\n\u2714 [10/26] Built RadioProof.Net (1.1s)\n\u2714 [12/26] Built RadioProof.Bounds (1.5s)\n\u2714 [14/26] Built RadioProof.Net:c.o (502ms)\n\u2714 [15/26] Built RadioProof.Model.Baseline (9.9s)\n\u2714 [17/26] Built Main (946ms)\n\u2714 [19/26] Built Main:c.o (422ms)\n\u2139 [20/26] Built RadioProof.Proofs.Baseline (16s)\ninfo: RadioProof/Proofs/Baseline.lean:30:0: WIDTH conv1 18\ninfo: RadioProof/Proofs/Baseline.lean:52:0: WIDTH conv2 20\ninfo: RadioProof/Proofs/Baseline.lean:74:0: WIDTH conv3 19\ninfo: RadioProof/Proofs/Baseline.lean:96:0: WIDTH dense1 21\ninfo: RadioProof/Proofs/Baseline.lean:114:0: WIDTH dense2 18\ninfo: RadioProof/Proofs/Baseline.lean:134:0: 'RadioProof.term_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:135:0: 'RadioProof.prefix_sum_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:136:0: 'RadioProof.prefix_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:137:0: 'RadioProof.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:138:0: 'RadioProof.interval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:139:0: 'RadioProof.layer_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:140:0: 'RadioProof.requant_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:141:0: 'RadioProof.Baseline.layer1_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:142:0: 'RadioProof.Baseline.layer1_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:143:0: 'RadioProof.Baseline.layer1_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:144:0: 'RadioProof.Baseline.layer1_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:145:0: 'RadioProof.Baseline.layer1_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:146:0: 'RadioProof.Baseline.layer2_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:147:0: 'RadioProof.Baseline.layer2_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:148:0: 'RadioProof.Baseline.layer2_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:149:0: 'RadioProof.Baseline.layer2_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:150:0: 'RadioProof.Baseline.layer2_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:151:0: 'RadioProof.Baseline.layer3_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:152:0: 'RadioProof.Baseline.layer3_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:153:0: 'RadioProof.Baseline.layer3_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:154:0: 'RadioProof.Baseline.layer3_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:155:0: 'RadioProof.Baseline.layer3_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:156:0: 'RadioProof.Baseline.layer4_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:157:0: 'RadioProof.Baseline.layer4_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:158:0: 'RadioProof.Baseline.layer4_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:159:0: 'RadioProof.Baseline.layer4_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:160:0: 'RadioProof.Baseline.layer4_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:161:0: 'RadioProof.Baseline.layer5_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:162:0: 'RadioProof.Baseline.layer5_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:163:0: 'RadioProof.Baseline.layer5_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:164:0: 'RadioProof.Baseline.layer5_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:165:0: 'RadioProof.Baseline.layer1_witness' depends on axioms: [propext, Classical.choice]\ninfo: RadioProof/Proofs/Baseline.lean:166:0: 'RadioProof.Baseline.layer3_tamper_rejected' does not depend on any axioms\n\u2714 [22/26] Built RadioProof (668ms)\n\u2714 [25/26] Built RadioProof.Model.Baseline:c.o (56s)\n\u2714 [26/26] Built radioproof:exe (2.9s)\nBuild completed successfully (26 jobs).\n",
+      "run_seconds": 24.020824100000027,
+      "vectors": 1000,
+      "logits": 11000,
+      "logit_mismatches": 0,
+      "argmax_mismatches": 0,
+      "audits": {
+        "RadioProof.term_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_sum_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_enclosed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.check_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.interval_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.layer_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.requant_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer1_certificate": [],
+        "RadioProof.Baseline.layer1_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer1_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer1_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer1_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer2_certificate": [],
+        "RadioProof.Baseline.layer2_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer2_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer2_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer2_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer3_certificate": [],
+        "RadioProof.Baseline.layer3_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer3_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer3_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer3_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer4_certificate": [],
+        "RadioProof.Baseline.layer4_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer4_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer4_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer4_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer5_certificate": [],
+        "RadioProof.Baseline.layer5_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer5_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer5_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer1_witness": [
+          "propext",
+          "Classical.choice"
+        ],
+        "RadioProof.Baseline.layer3_tamper_rejected": []
+      },
+      "step": 0,
+      "seed": 1337,
+      "versions": {
+        "numpy": "2.5.5",
+        "torch": "2.16.0+cpu",
+        "matplotlib": "3.11.2",
+        "pytest": "9.2.0"
+      },
+      "python": "3.13.7",
+      "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+      "bounds": {
+        "conv1": {
+          "lo": -73214,
+          "hi": 70861,
+          "bits": 18,
+          "box": [
+            -128,
+            127
+          ],
+          "multiplier": 1275377318,
+          "observed_bits": 17
+        },
+        "conv2": {
+          "lo": -433740,
+          "hi": 345356,
+          "bits": 20,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1730197626,
+          "observed_bits": 19
+        },
+        "conv3": {
+          "lo": -214538,
+          "hi": 244694,
+          "bits": 19,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1360373286,
+          "observed_bits": 17
+        },
+        "dense1": {
+          "lo": -723186,
+          "hi": 597144,
+          "bits": 21,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1808426461,
+          "observed_bits": 19
+        },
+        "dense2": {
+          "lo": -67241,
+          "hi": 32740,
+          "bits": 18,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": null,
+          "observed_bits": 16
+        }
+      },
+      "lean_widths": {
+        "conv1": 18,
+        "conv2": 20,
+        "conv3": 19,
+        "dense1": 21,
+        "dense2": 18
+      },
+      "validation": {
+        "seed": 1337,
+        "smoke": false,
+        "python": "3.13.7",
+        "versions": {
+          "numpy": "2.5.5",
+          "torch": "2.16.0+cpu",
+          "matplotlib": "3.11.2",
+          "pytest": "9.2.0"
+        },
+        "checkpoint_sha256": "ddaad0d1fd53fe1e5dca0469804abe18c3e3840a158487d416e96d49f049bf72",
+        "split_sha256": "934f7eb0c30032810c97d4621ffa22823aa8a5739a4dd9079b9b3579e160b473",
+        "fold_samples": 1000,
+        "fold_max_abs": 1.9184653865522705e-13,
+        "calibration_samples": 8192,
+        "s_in": 0.00015824650392288298,
+        "hidden_scales": [
+          0.030135148174597375,
+          0.03064076028961679,
+          0.06594081073100026,
+          0.4378059667707229
+        ],
+        "layers": {
+          "conv1": {
+            "input": 0.00015824650392288298,
+            "weight": 0.8835640982697275,
+            "bias": 0.000139820929542959,
+            "requant": {
+              "M": 1275377318,
+              "sh": 38
+            },
+            "min_prefix": -54429,
+            "max_prefix": 55021,
+            "max_abs_prefix": 55021,
+            "max_abs_acc": 55021
+          },
+          "conv2": {
+            "input": 0.030135148174597375,
+            "weight": 0.0032000155368878394,
+            "bias": 9.643294236512882e-05,
+            "requant": {
+              "M": 1730197626,
+              "sh": 39
+            },
+            "min_prefix": -134601,
+            "max_prefix": 102529,
+            "max_abs_prefix": 134601,
+            "max_abs_acc": 134601
+          },
+          "conv3": {
+            "input": 0.03064076028961679,
+            "weight": 0.010650573775343368,
+            "bias": 0.000326341677997175,
+            "requant": {
+              "M": 1360373286,
+              "sh": 38
+            },
+            "min_prefix": -35363,
+            "max_prefix": 42159,
+            "max_abs_prefix": 42159,
+            "max_abs_acc": 37849
+          },
+          "dense1": {
+            "input": 0.06594081073100026,
+            "weight": 0.010920145380215383,
+            "bias": 0.0007200832396717894,
+            "requant": {
+              "M": 1808426461,
+              "sh": 40
+            },
+            "min_prefix": -151928,
+            "max_prefix": 91782,
+            "max_abs_prefix": 151928,
+            "max_abs_acc": 126793
+          },
+          "dense2": {
+            "input": 0.4378059667707229,
+            "weight": 0.009184434657960426,
+            "bias": 0.004021000294670898,
+            "requant": null,
+            "min_prefix": -19504,
+            "max_prefix": 8033,
+            "max_abs_prefix": 19504,
+            "max_abs_acc": 18428
+          }
+        },
+        "float_val": {
+          "P": 0.8246818181818182,
+          "overall": 0.5583181818181818
+        },
+        "int8_val": {
+          "P": 0.823,
+          "overall": 0.5556136363636364,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 24447,
+          "P_correct": 18106
+        },
+        "delta_pts": {
+          "P": -0.16818181818182287,
+          "overall": -0.27045454545454595
+        },
+        "T4_4": true,
+        "wrapped_val": {
+          "P": 0.823,
+          "overall": 0.5556136363636364,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 24447,
+          "P_correct": 18106
+        },
+        "mismatches": {
+          "conv1": 0,
+          "conv2": 0,
+          "conv3": 0,
+          "dense1": 0,
+          "dense2": 0
+        },
+        "vectors": 1000,
+        "activation_vectors": 50
+      },
+      "sha256": {
+        "lean/RadioProof/Model/Baseline.lean": "c0d4004cb8cc56e12b94dca0fe8549c4ce40efc5efa3c5b133f383415b8e2032",
+        "lean/RadioProof/Proofs/Baseline.lean": "c0639c56aa967dd81fed0c6adb6ec56423ea1f87606d2a950c9c5a13d398a1b6",
+        "artifacts/int8/baseline/model.json": "2de3dd7ee805eafc365b373c914fe6a8ee6f69deb8f0baa1a93f91b1290eea6b",
+        "artifacts/int8/baseline/test_vectors.json": "05d711f4099dd26479bf0ce5c8451c6b4d8b49825e28dc4b94d3ca118dbdd78f",
+        "artifacts/int8/baseline/validation.json": "d2614137b2af985c3110c16117b6cb03d934ed466f0c792fdb2f64da8cf32069"
+      }
+    },
+    {
+      "build_seconds": 61.187048899999354,
+      "build_log": "\u2714 [4/26] Built RadioProof.Defs (1.1s)\n\u2714 [6/26] Built RadioProof.Check (1.0s)\n\u2714 [8/26] Built RadioProof.Defs:c.o (454ms)\n\u2714 [9/26] Built RadioProof.Check:c.o (477ms)\n\u2714 [10/26] Built RadioProof.Net (1.3s)\n\u2714 [12/26] Built RadioProof.Bounds (1.7s)\n\u2714 [14/26] Built RadioProof.Net:c.o (553ms)\n\u2714 [15/26] Built RadioProof.Model.Step01 (10s)\n\u2714 [17/26] Built Main (1.2s)\n\u2714 [19/26] Built Main:c.o (536ms)\n\u2139 [20/26] Built RadioProof.Proofs.Step01 (11s)\ninfo: RadioProof/Proofs/Step01.lean:30:0: WIDTH conv1 18\ninfo: RadioProof/Proofs/Step01.lean:52:0: WIDTH conv2 20\ninfo: RadioProof/Proofs/Step01.lean:74:0: WIDTH conv3 19\ninfo: RadioProof/Proofs/Step01.lean:96:0: WIDTH dense1 21\ninfo: RadioProof/Proofs/Step01.lean:114:0: WIDTH dense2 18\ninfo: RadioProof/Proofs/Step01.lean:118:0: 'RadioProof.term_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:119:0: 'RadioProof.prefix_sum_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:120:0: 'RadioProof.prefix_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:121:0: 'RadioProof.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:122:0: 'RadioProof.interval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:123:0: 'RadioProof.layer_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:124:0: 'RadioProof.requant_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:125:0: 'RadioProof.Step01.layer1_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step01.lean:126:0: 'RadioProof.Step01.layer1_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:127:0: 'RadioProof.Step01.layer1_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:128:0: 'RadioProof.Step01.layer1_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:129:0: 'RadioProof.Step01.layer1_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:130:0: 'RadioProof.Step01.layer2_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step01.lean:131:0: 'RadioProof.Step01.layer2_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:132:0: 'RadioProof.Step01.layer2_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:133:0: 'RadioProof.Step01.layer2_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:134:0: 'RadioProof.Step01.layer2_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:135:0: 'RadioProof.Step01.layer3_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step01.lean:136:0: 'RadioProof.Step01.layer3_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:137:0: 'RadioProof.Step01.layer3_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:138:0: 'RadioProof.Step01.layer3_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:139:0: 'RadioProof.Step01.layer3_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:140:0: 'RadioProof.Step01.layer4_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step01.lean:141:0: 'RadioProof.Step01.layer4_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:142:0: 'RadioProof.Step01.layer4_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:143:0: 'RadioProof.Step01.layer4_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:144:0: 'RadioProof.Step01.layer4_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:145:0: 'RadioProof.Step01.layer5_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step01.lean:146:0: 'RadioProof.Step01.layer5_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:147:0: 'RadioProof.Step01.layer5_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step01.lean:148:0: 'RadioProof.Step01.layer5_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2714 [22/26] Built RadioProof (681ms)\n\u2714 [25/26] Built RadioProof.Model.Step01:c.o (43s)\n\u2714 [26/26] Built radioproof:exe (2.5s)\nBuild completed successfully (26 jobs).\n",
+      "run_seconds": 13.913007199997082,
+      "vectors": 1000,
+      "logits": 11000,
+      "logit_mismatches": 0,
+      "argmax_mismatches": 0,
+      "audits": {
+        "RadioProof.term_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_sum_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_enclosed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.check_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.interval_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.layer_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.requant_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer1_certificate": [],
+        "RadioProof.Step01.layer1_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer1_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer1_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer1_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer2_certificate": [],
+        "RadioProof.Step01.layer2_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer2_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer2_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer2_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer3_certificate": [],
+        "RadioProof.Step01.layer3_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer3_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer3_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer3_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer4_certificate": [],
+        "RadioProof.Step01.layer4_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer4_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer4_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer4_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer5_certificate": [],
+        "RadioProof.Step01.layer5_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer5_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step01.layer5_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "step": 1,
+      "seed": 1337,
+      "versions": {
+        "numpy": "2.5.5",
+        "torch": "2.16.0+cpu",
+        "matplotlib": "3.11.2",
+        "pytest": "9.2.0"
+      },
+      "python": "3.13.7",
+      "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+      "bounds": {
+        "conv1": {
+          "lo": -76697,
+          "hi": 74008,
+          "bits": 18,
+          "box": [
+            -128,
+            127
+          ],
+          "multiplier": 1226751283,
+          "observed_bits": 17
+        },
+        "conv2": {
+          "lo": -488180,
+          "hi": 318290,
+          "bits": 20,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1655684742,
+          "observed_bits": 19
+        },
+        "conv3": {
+          "lo": -190540,
+          "hi": 190460,
+          "bits": 19,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1164276785,
+          "observed_bits": 17
+        },
+        "dense1": {
+          "lo": -662116,
+          "hi": 523589,
+          "bits": 21,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1547498225,
+          "observed_bits": 19
+        },
+        "dense2": {
+          "lo": -67217,
+          "hi": 30065,
+          "bits": 18,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": null,
+          "observed_bits": 16
+        }
+      },
+      "lean_widths": {
+        "conv1": 18,
+        "conv2": 20,
+        "conv3": 19,
+        "dense1": 21,
+        "dense2": 18
+      },
+      "validation": {
+        "seed": 1337,
+        "smoke": false,
+        "python": "3.13.7",
+        "versions": {
+          "numpy": "2.5.5",
+          "torch": "2.16.0+cpu",
+          "matplotlib": "3.11.2",
+          "pytest": "9.2.0"
+        },
+        "checkpoint_sha256": "fd98c899e589a276dd87f664c57e0d32c4bbe041a070cffbaa4b54d7ca9953d0",
+        "split_sha256": "934f7eb0c30032810c97d4621ffa22823aa8a5739a4dd9079b9b3579e160b473",
+        "fold_samples": 1000,
+        "fold_max_abs": 1.0658141036401503e-13,
+        "calibration_samples": 8192,
+        "s_in": 0.00015824650392288298,
+        "hidden_scales": [
+          0.03056078346078197,
+          0.03248488233329553,
+          0.0446874092707745,
+          0.356331795412746
+        ],
+        "layers": {
+          "conv1": {
+            "input": 0.00015824650392288298,
+            "weight": 0.8618804806516975,
+            "bias": 0.00013638957286250512,
+            "requant": {
+              "M": 1226751283,
+              "sh": 38
+            },
+            "min_prefix": -55784,
+            "max_prefix": 55307,
+            "max_abs_prefix": 55784,
+            "max_abs_acc": 55784
+          },
+          "conv2": {
+            "input": 0.03056078346078197,
+            "weight": 0.0032012871395148247,
+            "bias": 9.783384306649868e-05,
+            "requant": {
+              "M": 1655684742,
+              "sh": 39
+            },
+            "min_prefix": -147140,
+            "max_prefix": 94047,
+            "max_abs_prefix": 147140,
+            "max_abs_acc": 147140
+          },
+          "conv3": {
+            "input": 0.03248488233329553,
+            "weight": 0.011653336248747764,
+            "bias": 0.00037855725683089863,
+            "requant": {
+              "M": 1164276785,
+              "sh": 37
+            },
+            "min_prefix": -35415,
+            "max_prefix": 40187,
+            "max_abs_prefix": 40187,
+            "max_abs_acc": 33026
+          },
+          "dense1": {
+            "input": 0.0446874092707745,
+            "weight": 0.011222761447035422,
+            "bias": 0.0005015161339319413,
+            "requant": {
+              "M": 1547498225,
+              "sh": 40
+            },
+            "min_prefix": -163339,
+            "max_prefix": 102046,
+            "max_abs_prefix": 163339,
+            "max_abs_acc": 163339
+          },
+          "dense2": {
+            "input": 0.356331795412746,
+            "weight": 0.009022807511757679,
+            "bias": 0.003215113200328225,
+            "requant": null,
+            "min_prefix": -23582,
+            "max_prefix": 8930,
+            "max_abs_prefix": 23582,
+            "max_abs_acc": 22987
+          }
+        },
+        "float_val": {
+          "P": 0.8212272727272727,
+          "overall": 0.5568636363636363
+        },
+        "int8_val": {
+          "P": 0.8155454545454546,
+          "overall": 0.5550227272727273,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 24421,
+          "P_correct": 17942
+        },
+        "delta_pts": {
+          "P": -0.5681818181818121,
+          "overall": -0.18409090909090597
+        },
+        "T4_4": true,
+        "wrapped_val": {
+          "P": 0.8155454545454546,
+          "overall": 0.5550227272727273,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 24421,
+          "P_correct": 17942
+        },
+        "mismatches": {
+          "conv1": 0,
+          "conv2": 0,
+          "conv3": 0,
+          "dense1": 0,
+          "dense2": 0
+        },
+        "vectors": 1000,
+        "activation_vectors": 50
+      },
+      "sha256": {
+        "lean/RadioProof/Model/Step01.lean": "040521afe30f93dba652ef222c6ff7c5ac01ece069434ac5b53ac12764924f35",
+        "lean/RadioProof/Proofs/Step01.lean": "e4652451df4832c555e28d6234fbbffcb83841d95757e9312855805d37a2e2be",
+        "artifacts/int8/step_01/model.json": "bede03b30bd66c579008702c4a4ea35bae1d00cc05bebe5e34c0f2d8279a9646",
+        "artifacts/int8/step_01/test_vectors.json": "a7c43b31e3828f3222b53c18bef7666605392954d73f06f17b483ba2ef86f5ed",
+        "artifacts/int8/step_01/validation.json": "f79df778fad868638601b20060b2e0fb1e3bc246fd6c91923d839053c231036c"
+      }
+    },
+    {
+      "build_seconds": 60.13809670000046,
+      "build_log": "\u2714 [4/26] Built RadioProof.Defs (910ms)\n\u2714 [6/26] Built RadioProof.Check (907ms)\n\u2714 [8/26] Built RadioProof.Defs:c.o (377ms)\n\u2714 [9/26] Built RadioProof.Check:c.o (424ms)\n\u2714 [10/26] Built RadioProof.Net (1.2s)\n\u2714 [12/26] Built RadioProof.Bounds (1.5s)\n\u2714 [14/26] Built RadioProof.Net:c.o (571ms)\n\u2714 [15/26] Built RadioProof.Model.Step02 (6.8s)\n\u2714 [17/26] Built Main (1.3s)\n\u2714 [19/26] Built Main:c.o (687ms)\n\u2139 [20/26] Built RadioProof.Proofs.Step02 (10s)\ninfo: RadioProof/Proofs/Step02.lean:30:0: WIDTH conv1 18\ninfo: RadioProof/Proofs/Step02.lean:52:0: WIDTH conv2 20\ninfo: RadioProof/Proofs/Step02.lean:74:0: WIDTH conv3 19\ninfo: RadioProof/Proofs/Step02.lean:96:0: WIDTH dense1 21\ninfo: RadioProof/Proofs/Step02.lean:114:0: WIDTH dense2 18\ninfo: RadioProof/Proofs/Step02.lean:118:0: 'RadioProof.term_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:119:0: 'RadioProof.prefix_sum_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:120:0: 'RadioProof.prefix_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:121:0: 'RadioProof.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:122:0: 'RadioProof.interval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:123:0: 'RadioProof.layer_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:124:0: 'RadioProof.requant_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:125:0: 'RadioProof.Step02.layer1_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step02.lean:126:0: 'RadioProof.Step02.layer1_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:127:0: 'RadioProof.Step02.layer1_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:128:0: 'RadioProof.Step02.layer1_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:129:0: 'RadioProof.Step02.layer1_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:130:0: 'RadioProof.Step02.layer2_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step02.lean:131:0: 'RadioProof.Step02.layer2_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:132:0: 'RadioProof.Step02.layer2_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:133:0: 'RadioProof.Step02.layer2_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:134:0: 'RadioProof.Step02.layer2_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:135:0: 'RadioProof.Step02.layer3_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step02.lean:136:0: 'RadioProof.Step02.layer3_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:137:0: 'RadioProof.Step02.layer3_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:138:0: 'RadioProof.Step02.layer3_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:139:0: 'RadioProof.Step02.layer3_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:140:0: 'RadioProof.Step02.layer4_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step02.lean:141:0: 'RadioProof.Step02.layer4_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:142:0: 'RadioProof.Step02.layer4_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:143:0: 'RadioProof.Step02.layer4_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:144:0: 'RadioProof.Step02.layer4_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:145:0: 'RadioProof.Step02.layer5_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step02.lean:146:0: 'RadioProof.Step02.layer5_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:147:0: 'RadioProof.Step02.layer5_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step02.lean:148:0: 'RadioProof.Step02.layer5_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2714 [22/26] Built RadioProof (1.1s)\n\u2714 [25/26] Built RadioProof.Model.Step02:c.o (47s)\n\u2714 [26/26] Built radioproof:exe (1.0s)\nBuild completed successfully (26 jobs).\n",
+      "run_seconds": 10.269910900002287,
+      "vectors": 1000,
+      "logits": 11000,
+      "logit_mismatches": 0,
+      "argmax_mismatches": 0,
+      "audits": {
+        "RadioProof.term_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_sum_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_enclosed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.check_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.interval_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.layer_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.requant_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer1_certificate": [],
+        "RadioProof.Step02.layer1_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer1_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer1_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer1_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer2_certificate": [],
+        "RadioProof.Step02.layer2_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer2_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer2_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer2_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer3_certificate": [],
+        "RadioProof.Step02.layer3_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer3_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer3_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer3_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer4_certificate": [],
+        "RadioProof.Step02.layer4_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer4_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer4_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer4_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer5_certificate": [],
+        "RadioProof.Step02.layer5_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer5_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step02.layer5_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "step": 2,
+      "seed": 1337,
+      "versions": {
+        "numpy": "2.5.5",
+        "torch": "2.16.0+cpu",
+        "matplotlib": "3.11.2",
+        "pytest": "9.2.0"
+      },
+      "python": "3.13.7",
+      "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+      "bounds": {
+        "conv1": {
+          "lo": -78882,
+          "hi": 76158,
+          "bits": 18,
+          "box": [
+            -128,
+            127
+          ],
+          "multiplier": 1140304247,
+          "observed_bits": 17
+        },
+        "conv2": {
+          "lo": -470233,
+          "hi": 282612,
+          "bits": 20,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1717403622,
+          "observed_bits": 19
+        },
+        "conv3": {
+          "lo": -167534,
+          "hi": 168508,
+          "bits": 19,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1389296547,
+          "observed_bits": 17
+        },
+        "dense1": {
+          "lo": -599425,
+          "hi": 487141,
+          "bits": 21,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1401271794,
+          "observed_bits": 19
+        },
+        "dense2": {
+          "lo": -68609,
+          "hi": 28165,
+          "bits": 18,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": null,
+          "observed_bits": 16
+        }
+      },
+      "lean_widths": {
+        "conv1": 18,
+        "conv2": 20,
+        "conv3": 19,
+        "dense1": 21,
+        "dense2": 18
+      },
+      "validation": {
+        "seed": 1337,
+        "smoke": false,
+        "python": "3.13.7",
+        "versions": {
+          "numpy": "2.5.5",
+          "torch": "2.16.0+cpu",
+          "matplotlib": "3.11.2",
+          "pytest": "9.2.0"
+        },
+        "checkpoint_sha256": "814a9e47a7179a44d8b4c6c91d4bc95b4390a417d7dda5d8ea0d353ee0af8876",
+        "split_sha256": "934f7eb0c30032810c97d4621ffa22823aa8a5739a4dd9079b9b3579e160b473",
+        "fold_samples": 1000,
+        "fold_max_abs": 1.8474111129762605e-13,
+        "calibration_samples": 8192,
+        "s_in": 0.00015824650392288298,
+        "hidden_scales": [
+          0.03093766424219119,
+          0.03204395132646158,
+          0.04211543259579784,
+          0.3644570860930611
+        ],
+        "layers": {
+          "conv1": {
+            "input": 0.00015824650392288298,
+            "weight": 0.8110251170682239,
+            "bias": 0.0001283418893696933,
+            "requant": {
+              "M": 1140304247,
+              "sh": 38
+            },
+            "min_prefix": -59349,
+            "max_prefix": 58049,
+            "max_abs_prefix": 59349,
+            "max_abs_acc": 59349
+          },
+          "conv2": {
+            "input": 0.03093766424219119,
+            "weight": 0.0032356466270185343,
+            "bias": 0.00010010334895307785,
+            "requant": {
+              "M": 1717403622,
+              "sh": 39
+            },
+            "min_prefix": -140573,
+            "max_prefix": 84252,
+            "max_abs_prefix": 140573,
+            "max_abs_acc": 140573
+          },
+          "conv3": {
+            "input": 0.03204395132646158,
+            "weight": 0.013285573899888716,
+            "bias": 0.0004257222833921424,
+            "requant": {
+              "M": 1389296547,
+              "sh": 37
+            },
+            "min_prefix": -30885,
+            "max_prefix": 38657,
+            "max_abs_prefix": 38657,
+            "max_abs_acc": 26788
+          },
+          "dense1": {
+            "input": 0.04211543259579784,
+            "weight": 0.011028785405196542,
+            "bias": 0.000464482068346074,
+            "requant": {
+              "M": 1401271794,
+              "sh": 40
+            },
+            "min_prefix": -169797,
+            "max_prefix": 112071,
+            "max_abs_prefix": 169797,
+            "max_abs_acc": 169797
+          },
+          "dense2": {
+            "input": 0.3644570860930611,
+            "weight": 0.008950894273172213,
+            "bias": 0.0032622168447274127,
+            "requant": null,
+            "min_prefix": -24885,
+            "max_prefix": 9109,
+            "max_abs_prefix": 24885,
+            "max_abs_acc": 23570
+          }
+        },
+        "float_val": {
+          "P": 0.8169090909090909,
+          "overall": 0.5551136363636363
+        },
+        "int8_val": {
+          "P": 0.8151818181818182,
+          "overall": 0.5520227272727273,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 24289,
+          "P_correct": 17934
+        },
+        "delta_pts": {
+          "P": -0.17272727272726884,
+          "overall": -0.3090909090909033
+        },
+        "T4_4": true,
+        "wrapped_val": {
+          "P": 0.8151818181818182,
+          "overall": 0.5520227272727273,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 24289,
+          "P_correct": 17934
+        },
+        "mismatches": {
+          "conv1": 0,
+          "conv2": 0,
+          "conv3": 0,
+          "dense1": 0,
+          "dense2": 0
+        },
+        "vectors": 1000,
+        "activation_vectors": 50
+      },
+      "sha256": {
+        "lean/RadioProof/Model/Step02.lean": "378410fd036b9a346bfaff3de721eff14af87b5023fec81929e8b60d67b89a06",
+        "lean/RadioProof/Proofs/Step02.lean": "f2e2c9894bfc80041d3b029b73446407dd7146b61030f64e978c52bdd4218766",
+        "artifacts/int8/step_02/model.json": "8d891886fdb9044cd0fb6e226177124a0d46b9714732da8e7b194f5a0bf22b94",
+        "artifacts/int8/step_02/test_vectors.json": "cd23c49a6e414f92103b5d57359f083779f2f44b1303efd5cff47e1d67a55bbf",
+        "artifacts/int8/step_02/validation.json": "857d64730426ae55b643a06a4e2f70c99563c8ea6db8d3f9de0eea7a72d2d3e6"
+      }
+    },
+    {
+      "build_seconds": 25.415387900000496,
+      "build_log": "\u2714 [4/26] Built RadioProof.Defs (610ms)\n\u2714 [6/26] Built RadioProof.Check (589ms)\n\u2714 [8/26] Built RadioProof.Check:c.o (257ms)\n\u2714 [9/26] Built RadioProof.Defs:c.o (263ms)\n\u2714 [10/26] Built RadioProof.Net (865ms)\n\u2714 [12/26] Built RadioProof.Bounds (938ms)\n\u2714 [14/26] Built RadioProof.Net:c.o (347ms)\n\u2714 [15/26] Built RadioProof.Model.Step03 (3.5s)\n\u2714 [17/26] Built Main (786ms)\n\u2714 [19/26] Built Main:c.o (441ms)\n\u2139 [20/26] Built RadioProof.Proofs.Step03 (5.3s)\ninfo: RadioProof/Proofs/Step03.lean:30:0: WIDTH conv1 18\ninfo: RadioProof/Proofs/Step03.lean:52:0: WIDTH conv2 20\ninfo: RadioProof/Proofs/Step03.lean:74:0: WIDTH conv3 19\ninfo: RadioProof/Proofs/Step03.lean:96:0: WIDTH dense1 21\ninfo: RadioProof/Proofs/Step03.lean:114:0: WIDTH dense2 18\ninfo: RadioProof/Proofs/Step03.lean:118:0: 'RadioProof.term_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:119:0: 'RadioProof.prefix_sum_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:120:0: 'RadioProof.prefix_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:121:0: 'RadioProof.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:122:0: 'RadioProof.interval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:123:0: 'RadioProof.layer_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:124:0: 'RadioProof.requant_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:125:0: 'RadioProof.Step03.layer1_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step03.lean:126:0: 'RadioProof.Step03.layer1_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:127:0: 'RadioProof.Step03.layer1_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:128:0: 'RadioProof.Step03.layer1_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:129:0: 'RadioProof.Step03.layer1_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:130:0: 'RadioProof.Step03.layer2_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step03.lean:131:0: 'RadioProof.Step03.layer2_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:132:0: 'RadioProof.Step03.layer2_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:133:0: 'RadioProof.Step03.layer2_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:134:0: 'RadioProof.Step03.layer2_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:135:0: 'RadioProof.Step03.layer3_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step03.lean:136:0: 'RadioProof.Step03.layer3_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:137:0: 'RadioProof.Step03.layer3_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:138:0: 'RadioProof.Step03.layer3_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:139:0: 'RadioProof.Step03.layer3_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:140:0: 'RadioProof.Step03.layer4_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step03.lean:141:0: 'RadioProof.Step03.layer4_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:142:0: 'RadioProof.Step03.layer4_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:143:0: 'RadioProof.Step03.layer4_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:144:0: 'RadioProof.Step03.layer4_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:145:0: 'RadioProof.Step03.layer5_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step03.lean:146:0: 'RadioProof.Step03.layer5_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:147:0: 'RadioProof.Step03.layer5_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step03.lean:148:0: 'RadioProof.Step03.layer5_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2714 [22/26] Built RadioProof (523ms)\n\u2714 [25/26] Built RadioProof.Model.Step03:c.o (17s)\n\u2714 [26/26] Built radioproof:exe (1.9s)\nBuild completed successfully (26 jobs).\n",
+      "run_seconds": 8.898621299995284,
+      "vectors": 1000,
+      "logits": 11000,
+      "logit_mismatches": 0,
+      "argmax_mismatches": 0,
+      "audits": {
+        "RadioProof.term_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_sum_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_enclosed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.check_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.interval_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.layer_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.requant_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer1_certificate": [],
+        "RadioProof.Step03.layer1_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer1_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer1_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer1_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer2_certificate": [],
+        "RadioProof.Step03.layer2_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer2_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer2_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer2_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer3_certificate": [],
+        "RadioProof.Step03.layer3_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer3_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer3_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer3_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer4_certificate": [],
+        "RadioProof.Step03.layer4_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer4_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer4_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer4_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer5_certificate": [],
+        "RadioProof.Step03.layer5_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer5_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step03.layer5_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "step": 3,
+      "seed": 1337,
+      "versions": {
+        "numpy": "2.5.5",
+        "torch": "2.16.0+cpu",
+        "matplotlib": "3.11.2",
+        "pytest": "9.2.0"
+      },
+      "python": "3.13.7",
+      "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+      "bounds": {
+        "conv1": {
+          "lo": -75824,
+          "hi": 73606,
+          "bits": 18,
+          "box": [
+            -128,
+            127
+          ],
+          "multiplier": 1141865852,
+          "observed_bits": 17
+        },
+        "conv2": {
+          "lo": -380294,
+          "hi": 237305,
+          "bits": 20,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 2025394343,
+          "observed_bits": 18
+        },
+        "conv3": {
+          "lo": -172975,
+          "hi": 171957,
+          "bits": 19,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1084990543,
+          "observed_bits": 17
+        },
+        "dense1": {
+          "lo": -571252,
+          "hi": 463512,
+          "bits": 21,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1568364643,
+          "observed_bits": 19
+        },
+        "dense2": {
+          "lo": -69484,
+          "hi": 26999,
+          "bits": 18,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": null,
+          "observed_bits": 16
+        }
+      },
+      "lean_widths": {
+        "conv1": 18,
+        "conv2": 20,
+        "conv3": 19,
+        "dense1": 21,
+        "dense2": 18
+      },
+      "validation": {
+        "seed": 1337,
+        "smoke": false,
+        "python": "3.13.7",
+        "versions": {
+          "numpy": "2.5.5",
+          "torch": "2.16.0+cpu",
+          "matplotlib": "3.11.2",
+          "pytest": "9.2.0"
+        },
+        "checkpoint_sha256": "6ade9f0c7fa1c6091ac4a42f2c8f45d1f0de81c9ef70429abe9791f8d2c8f016",
+        "split_sha256": "934f7eb0c30032810c97d4621ffa22823aa8a5739a4dd9079b9b3579e160b473",
+        "fold_samples": 1000,
+        "fold_max_abs": 2.984279490192421e-13,
+        "calibration_samples": 8192,
+        "s_in": 0.00015824650392288298,
+        "hidden_scales": [
+          0.031209215776316423,
+          0.031446473586981605,
+          0.043159762866812376,
+          0.32420279384987616
+        ],
+        "layers": {
+          "conv1": {
+            "input": 0.00015824650392288298,
+            "weight": 0.8192642085213296,
+            "bias": 0.0001296456967876482,
+            "requant": {
+              "M": 1141865852,
+              "sh": 38
+            },
+            "min_prefix": -59693,
+            "max_prefix": 57534,
+            "max_abs_prefix": 59693,
+            "max_abs_acc": 59693
+          },
+          "conv2": {
+            "input": 0.031209215776316423,
+            "weight": 0.0037121785467328244,
+            "bias": 0.00011585418126519744,
+            "requant": {
+              "M": 2025394343,
+              "sh": 39
+            },
+            "min_prefix": -114862,
+            "max_prefix": 64819,
+            "max_abs_prefix": 114862,
+            "max_abs_acc": 114862
+          },
+          "conv3": {
+            "input": 0.031446473586981605,
+            "weight": 0.01083485771329855,
+            "bias": 0.0003407180668999468,
+            "requant": {
+              "M": 1084990543,
+              "sh": 37
+            },
+            "min_prefix": -39733,
+            "max_prefix": 26168,
+            "max_abs_prefix": 39733,
+            "max_abs_acc": 33651
+          },
+          "dense1": {
+            "input": 0.043159762866812376,
+            "weight": 0.010714820989473598,
+            "bias": 0.00046244913306602443,
+            "requant": {
+              "M": 1568364643,
+              "sh": 40
+            },
+            "min_prefix": -153421,
+            "max_prefix": 101886,
+            "max_abs_prefix": 153421,
+            "max_abs_acc": 153421
+          },
+          "dense2": {
+            "input": 0.32420279384987616,
+            "weight": 0.008723773355559102,
+            "bias": 0.0028282716947853697,
+            "requant": null,
+            "min_prefix": -25413,
+            "max_prefix": 9449,
+            "max_abs_prefix": 25413,
+            "max_abs_acc": 23963
+          }
+        },
+        "float_val": {
+          "P": 0.8095909090909091,
+          "overall": 0.5500454545454545
+        },
+        "int8_val": {
+          "P": 0.8078636363636363,
+          "overall": 0.5491363636363636,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 24162,
+          "P_correct": 17773
+        },
+        "delta_pts": {
+          "P": -0.17272727272727995,
+          "overall": -0.09090909090908594
+        },
+        "T4_4": true,
+        "wrapped_val": {
+          "P": 0.8078636363636363,
+          "overall": 0.5491363636363636,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 24162,
+          "P_correct": 17773
+        },
+        "mismatches": {
+          "conv1": 0,
+          "conv2": 0,
+          "conv3": 0,
+          "dense1": 0,
+          "dense2": 0
+        },
+        "vectors": 1000,
+        "activation_vectors": 50
+      },
+      "sha256": {
+        "lean/RadioProof/Model/Step03.lean": "fb4f2e987aa858c9ec47d0541ef412d917da361e87ab550072295ff003ce0dd8",
+        "lean/RadioProof/Proofs/Step03.lean": "5e275d02eaf34510b6e08e9f614adedc57a4f393a2f6fd052a8d7b11cdd29196",
+        "artifacts/int8/step_03/model.json": "8332ddd6a7b7c4c0ceb1921cf3acf8bf11e94e27a25d278fb622e5585af564f4",
+        "artifacts/int8/step_03/test_vectors.json": "c7b5c1735469a9cdc1e417da2d1616d506275b1da2855b6a52d2e131b7ddf34e",
+        "artifacts/int8/step_03/validation.json": "d18a07ebbcce1e69a70bcff653846ce509e7b1b01248944653b26d0363f7ffc9"
+      }
+    },
+    {
+      "build_seconds": 16.18336460000137,
+      "build_log": "\u2714 [4/26] Built RadioProof.Defs (470ms)\n\u2714 [6/26] Built RadioProof.Check (448ms)\n\u2714 [8/26] Built RadioProof.Defs:c.o (187ms)\n\u2714 [9/26] Built RadioProof.Check:c.o (191ms)\n\u2714 [10/26] Built RadioProof.Net (557ms)\n\u2714 [12/26] Built RadioProof.Bounds (732ms)\n\u2714 [14/26] Built RadioProof.Net:c.o (229ms)\n\u2714 [15/26] Built RadioProof.Model.Step04 (2.0s)\n\u2714 [17/26] Built Main (596ms)\n\u2714 [19/26] Built Main:c.o (280ms)\n\u2139 [20/26] Built RadioProof.Proofs.Step04 (3.3s)\ninfo: RadioProof/Proofs/Step04.lean:30:0: WIDTH conv1 18\ninfo: RadioProof/Proofs/Step04.lean:52:0: WIDTH conv2 20\ninfo: RadioProof/Proofs/Step04.lean:74:0: WIDTH conv3 19\ninfo: RadioProof/Proofs/Step04.lean:96:0: WIDTH dense1 20\ninfo: RadioProof/Proofs/Step04.lean:114:0: WIDTH dense2 18\ninfo: RadioProof/Proofs/Step04.lean:118:0: 'RadioProof.term_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:119:0: 'RadioProof.prefix_sum_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:120:0: 'RadioProof.prefix_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:121:0: 'RadioProof.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:122:0: 'RadioProof.interval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:123:0: 'RadioProof.layer_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:124:0: 'RadioProof.requant_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:125:0: 'RadioProof.Step04.layer1_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step04.lean:126:0: 'RadioProof.Step04.layer1_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:127:0: 'RadioProof.Step04.layer1_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:128:0: 'RadioProof.Step04.layer1_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:129:0: 'RadioProof.Step04.layer1_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:130:0: 'RadioProof.Step04.layer2_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step04.lean:131:0: 'RadioProof.Step04.layer2_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:132:0: 'RadioProof.Step04.layer2_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:133:0: 'RadioProof.Step04.layer2_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:134:0: 'RadioProof.Step04.layer2_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:135:0: 'RadioProof.Step04.layer3_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step04.lean:136:0: 'RadioProof.Step04.layer3_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:137:0: 'RadioProof.Step04.layer3_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:138:0: 'RadioProof.Step04.layer3_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:139:0: 'RadioProof.Step04.layer3_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:140:0: 'RadioProof.Step04.layer4_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step04.lean:141:0: 'RadioProof.Step04.layer4_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:142:0: 'RadioProof.Step04.layer4_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:143:0: 'RadioProof.Step04.layer4_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:144:0: 'RadioProof.Step04.layer4_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:145:0: 'RadioProof.Step04.layer5_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step04.lean:146:0: 'RadioProof.Step04.layer5_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:147:0: 'RadioProof.Step04.layer5_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step04.lean:148:0: 'RadioProof.Step04.layer5_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2714 [22/26] Built RadioProof (342ms)\n\u2714 [25/26] Built RadioProof.Model.Step04:c.o (10s)\n\u2714 [26/26] Built radioproof:exe (1.5s)\nBuild completed successfully (26 jobs).\n",
+      "run_seconds": 7.031424100001459,
+      "vectors": 1000,
+      "logits": 11000,
+      "logit_mismatches": 0,
+      "argmax_mismatches": 0,
+      "audits": {
+        "RadioProof.term_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_sum_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_enclosed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.check_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.interval_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.layer_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.requant_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer1_certificate": [],
+        "RadioProof.Step04.layer1_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer1_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer1_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer1_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer2_certificate": [],
+        "RadioProof.Step04.layer2_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer2_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer2_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer2_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer3_certificate": [],
+        "RadioProof.Step04.layer3_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer3_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer3_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer3_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer4_certificate": [],
+        "RadioProof.Step04.layer4_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer4_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer4_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer4_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer5_certificate": [],
+        "RadioProof.Step04.layer5_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer5_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step04.layer5_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "step": 4,
+      "seed": 1337,
+      "versions": {
+        "numpy": "2.5.5",
+        "torch": "2.16.0+cpu",
+        "matplotlib": "3.11.2",
+        "pytest": "9.2.0"
+      },
+      "python": "3.13.7",
+      "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+      "bounds": {
+        "conv1": {
+          "lo": -77372,
+          "hi": 75373,
+          "bits": 18,
+          "box": [
+            -128,
+            127
+          ],
+          "multiplier": 2116691305,
+          "observed_bits": 17
+        },
+        "conv2": {
+          "lo": -302869,
+          "hi": 206925,
+          "bits": 20,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1227614353,
+          "observed_bits": 18
+        },
+        "conv3": {
+          "lo": -134981,
+          "hi": 142641,
+          "bits": 19,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1360807960,
+          "observed_bits": 16
+        },
+        "dense1": {
+          "lo": -499776,
+          "hi": 406823,
+          "bits": 20,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1627691420,
+          "observed_bits": 19
+        },
+        "dense2": {
+          "lo": -65813,
+          "hi": 24091,
+          "bits": 18,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": null,
+          "observed_bits": 16
+        }
+      },
+      "lean_widths": {
+        "conv1": 18,
+        "conv2": 20,
+        "conv3": 19,
+        "dense1": 20,
+        "dense2": 18
+      },
+      "validation": {
+        "seed": 1337,
+        "smoke": false,
+        "python": "3.13.7",
+        "versions": {
+          "numpy": "2.5.5",
+          "torch": "2.16.0+cpu",
+          "matplotlib": "3.11.2",
+          "pytest": "9.2.0"
+        },
+        "checkpoint_sha256": "4293451af9359d733973dd2a3721e1af758e95e5ac4de37d56e765672d0bb50d",
+        "split_sha256": "934f7eb0c30032810c97d4621ffa22823aa8a5739a4dd9079b9b3579e160b473",
+        "fold_samples": 1000,
+        "fold_max_abs": 1.7053025658242404e-13,
+        "calibration_samples": 8192,
+        "s_in": 0.00015824650392288298,
+        "hidden_scales": [
+          0.03210265160147708,
+          0.03140389152098421,
+          0.04353470621743286,
+          0.32662726064145314
+        ],
+        "layers": {
+          "conv1": {
+            "input": 0.00015824650392288298,
+            "weight": 0.7810781273141054,
+            "bias": 0.00012360288293808967,
+            "requant": {
+              "M": 2116691305,
+              "sh": 39
+            },
+            "min_prefix": -64395,
+            "max_prefix": 62362,
+            "max_abs_prefix": 64395,
+            "max_abs_acc": 64395
+          },
+          "conv2": {
+            "input": 0.03210265160147708,
+            "weight": 0.004368825367373756,
+            "bias": 0.0001402508786764948,
+            "requant": {
+              "M": 1227614353,
+              "sh": 38
+            },
+            "min_prefix": -88770,
+            "max_prefix": 55335,
+            "max_abs_prefix": 88770,
+            "max_abs_acc": 88770
+          },
+          "conv3": {
+            "input": 0.03140389152098421,
+            "weight": 0.013725846915186034,
+            "bias": 0.000431045007558138,
+            "requant": {
+              "M": 1360807960,
+              "sh": 37
+            },
+            "min_prefix": -30192,
+            "max_prefix": 22149,
+            "max_abs_prefix": 30192,
+            "max_abs_acc": 26514
+          },
+          "dense1": {
+            "input": 0.04353470621743286,
+            "weight": 0.011106802722600501,
+            "bias": 0.00048353139354339626,
+            "requant": {
+              "M": 1627691420,
+              "sh": 40
+            },
+            "min_prefix": -159283,
+            "max_prefix": 104250,
+            "max_abs_prefix": 159283,
+            "max_abs_acc": 159274
+          },
+          "dense2": {
+            "input": 0.32662726064145314,
+            "weight": 0.008947884003947101,
+            "bias": 0.002922622840746719,
+            "requant": null,
+            "min_prefix": -25608,
+            "max_prefix": 9268,
+            "max_abs_prefix": 25608,
+            "max_abs_acc": 24089
+          }
+        },
+        "float_val": {
+          "P": 0.8014545454545454,
+          "overall": 0.54475
+        },
+        "int8_val": {
+          "P": 0.7970454545454545,
+          "overall": 0.5419318181818182,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 23845,
+          "P_correct": 17535
+        },
+        "delta_pts": {
+          "P": -0.4409090909090918,
+          "overall": -0.281818181818172
+        },
+        "T4_4": true,
+        "wrapped_val": {
+          "P": 0.7970454545454545,
+          "overall": 0.5419318181818182,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 23845,
+          "P_correct": 17535
+        },
+        "mismatches": {
+          "conv1": 0,
+          "conv2": 0,
+          "conv3": 0,
+          "dense1": 0,
+          "dense2": 0
+        },
+        "vectors": 1000,
+        "activation_vectors": 50
+      },
+      "sha256": {
+        "lean/RadioProof/Model/Step04.lean": "f1a6b96d5cb720dada2153f5aea2ce726cc604701e1f027337f3cbbb06a333d4",
+        "lean/RadioProof/Proofs/Step04.lean": "265dbb178329ad45723866bfe904e2226b7f380583f003938fafd4f89a887a87",
+        "artifacts/int8/step_04/model.json": "d94425c22d599d365af10b7b87bdd88d3cc6d69fe3108cb6e5569fea2e48cfde",
+        "artifacts/int8/step_04/test_vectors.json": "5219efef5834d183f5510c8224fa87ed2542a20563c595fb25f90dc74542cf3c",
+        "artifacts/int8/step_04/validation.json": "a80011f21d22b374a5f4ece519a1ee38920e90df7b7e78736715567df072c298"
+      }
+    },
+    {
+      "build_seconds": 14.346573000002536,
+      "build_log": "\u2714 [4/26] Built RadioProof.Defs (494ms)\n\u2714 [6/26] Built RadioProof.Check (475ms)\n\u2714 [8/26] Built RadioProof.Check:c.o (233ms)\n\u2714 [9/26] Built RadioProof.Defs:c.o (242ms)\n\u2714 [10/26] Built RadioProof.Net (612ms)\n\u2714 [12/26] Built RadioProof.Bounds (779ms)\n\u2714 [14/26] Built RadioProof.Net:c.o (266ms)\n\u2714 [15/26] Built RadioProof.Model.Step05 (1.8s)\n\u2714 [17/26] Built Main (634ms)\n\u2714 [19/26] Built Main:c.o (347ms)\n\u2139 [20/26] Built RadioProof.Proofs.Step05 (2.8s)\ninfo: RadioProof/Proofs/Step05.lean:30:0: WIDTH conv1 18\ninfo: RadioProof/Proofs/Step05.lean:52:0: WIDTH conv2 19\ninfo: RadioProof/Proofs/Step05.lean:74:0: WIDTH conv3 18\ninfo: RadioProof/Proofs/Step05.lean:96:0: WIDTH dense1 20\ninfo: RadioProof/Proofs/Step05.lean:114:0: WIDTH dense2 18\ninfo: RadioProof/Proofs/Step05.lean:118:0: 'RadioProof.term_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:119:0: 'RadioProof.prefix_sum_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:120:0: 'RadioProof.prefix_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:121:0: 'RadioProof.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:122:0: 'RadioProof.interval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:123:0: 'RadioProof.layer_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:124:0: 'RadioProof.requant_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:125:0: 'RadioProof.Step05.layer1_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step05.lean:126:0: 'RadioProof.Step05.layer1_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:127:0: 'RadioProof.Step05.layer1_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:128:0: 'RadioProof.Step05.layer1_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:129:0: 'RadioProof.Step05.layer1_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:130:0: 'RadioProof.Step05.layer2_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step05.lean:131:0: 'RadioProof.Step05.layer2_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:132:0: 'RadioProof.Step05.layer2_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:133:0: 'RadioProof.Step05.layer2_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:134:0: 'RadioProof.Step05.layer2_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:135:0: 'RadioProof.Step05.layer3_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step05.lean:136:0: 'RadioProof.Step05.layer3_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:137:0: 'RadioProof.Step05.layer3_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:138:0: 'RadioProof.Step05.layer3_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:139:0: 'RadioProof.Step05.layer3_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:140:0: 'RadioProof.Step05.layer4_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step05.lean:141:0: 'RadioProof.Step05.layer4_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:142:0: 'RadioProof.Step05.layer4_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:143:0: 'RadioProof.Step05.layer4_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:144:0: 'RadioProof.Step05.layer4_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:145:0: 'RadioProof.Step05.layer5_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step05.lean:146:0: 'RadioProof.Step05.layer5_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:147:0: 'RadioProof.Step05.layer5_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step05.lean:148:0: 'RadioProof.Step05.layer5_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2714 [22/26] Built RadioProof (358ms)\n\u2714 [25/26] Built RadioProof.Model.Step05:c.o (9.2s)\n\u2714 [26/26] Built radioproof:exe (1.4s)\nBuild completed successfully (26 jobs).\n",
+      "run_seconds": 6.2319196999960695,
+      "vectors": 1000,
+      "logits": 11000,
+      "logit_mismatches": 0,
+      "argmax_mismatches": 0,
+      "audits": {
+        "RadioProof.term_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_sum_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_enclosed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.check_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.interval_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.layer_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.requant_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer1_certificate": [],
+        "RadioProof.Step05.layer1_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer1_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer1_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer1_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer2_certificate": [],
+        "RadioProof.Step05.layer2_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer2_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer2_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer2_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer3_certificate": [],
+        "RadioProof.Step05.layer3_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer3_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer3_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer3_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer4_certificate": [],
+        "RadioProof.Step05.layer4_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer4_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer4_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer4_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer5_certificate": [],
+        "RadioProof.Step05.layer5_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer5_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step05.layer5_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "step": 5,
+      "seed": 1337,
+      "versions": {
+        "numpy": "2.5.5",
+        "torch": "2.16.0+cpu",
+        "matplotlib": "3.11.2",
+        "pytest": "9.2.0"
+      },
+      "python": "3.13.7",
+      "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+      "bounds": {
+        "conv1": {
+          "lo": -75898,
+          "hi": 75062,
+          "bits": 18,
+          "box": [
+            -128,
+            127
+          ],
+          "multiplier": 2117614598,
+          "observed_bits": 17
+        },
+        "conv2": {
+          "lo": -223341,
+          "hi": 156255,
+          "bits": 19,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1556837202,
+          "observed_bits": 18
+        },
+        "conv3": {
+          "lo": -101577,
+          "hi": 120907,
+          "bits": 18,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1552603903,
+          "observed_bits": 16
+        },
+        "dense1": {
+          "lo": -467564,
+          "hi": 389783,
+          "bits": 20,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1857253219,
+          "observed_bits": 19
+        },
+        "dense2": {
+          "lo": -68215,
+          "hi": 23824,
+          "bits": 18,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": null,
+          "observed_bits": 16
+        }
+      },
+      "lean_widths": {
+        "conv1": 18,
+        "conv2": 19,
+        "conv3": 18,
+        "dense1": 20,
+        "dense2": 18
+      },
+      "validation": {
+        "seed": 1337,
+        "smoke": false,
+        "python": "3.13.7",
+        "versions": {
+          "numpy": "2.5.5",
+          "torch": "2.16.0+cpu",
+          "matplotlib": "3.11.2",
+          "pytest": "9.2.0"
+        },
+        "checkpoint_sha256": "9ed4ab2b711803ff90ff30afb79d4ef14b5c193315935214e65194a572d90cb4",
+        "split_sha256": "934f7eb0c30032810c97d4621ffa22823aa8a5739a4dd9079b9b3579e160b473",
+        "fold_samples": 1000,
+        "fold_max_abs": 1.872946242542639e-13,
+        "calibration_samples": 8192,
+        "s_in": 0.00015824650392288298,
+        "hidden_scales": [
+          0.03242264675703426,
+          0.03255886045987799,
+          0.04436941582859804,
+          0.2915025591627999
+        ],
+        "layers": {
+          "conv1": {
+            "input": 0.00015824650392288298,
+            "weight": 0.7892079145390907,
+            "bias": 0.00012488939334408052,
+            "requant": {
+              "M": 2117614598,
+              "sh": 39
+            },
+            "min_prefix": -63178,
+            "max_prefix": 64079,
+            "max_abs_prefix": 64079,
+            "max_abs_acc": 64079
+          },
+          "conv2": {
+            "input": 0.03242264675703426,
+            "weight": 0.005687535197140433,
+            "bias": 0.00018440494461508346,
+            "requant": {
+              "M": 1556837202,
+              "sh": 38
+            },
+            "min_prefix": -65843,
+            "max_prefix": 45247,
+            "max_abs_prefix": 65843,
+            "max_abs_acc": 65843
+          },
+          "conv3": {
+            "input": 0.03255886045987799,
+            "weight": 0.015394491509895547,
+            "bias": 0.0005012271009214656,
+            "requant": {
+              "M": 1552603903,
+              "sh": 37
+            },
+            "min_prefix": -25323,
+            "max_prefix": 18906,
+            "max_abs_prefix": 25323,
+            "max_abs_acc": 25323
+          },
+          "dense1": {
+            "input": 0.04436941582859804,
+            "weight": 0.011097622668649268,
+            "bias": 0.0004923950348941752,
+            "requant": {
+              "M": 1857253219,
+              "sh": 40
+            },
+            "min_prefix": -137551,
+            "max_prefix": 87862,
+            "max_abs_prefix": 137551,
+            "max_abs_acc": 137434
+          },
+          "dense2": {
+            "input": 0.2915025591627999,
+            "weight": 0.008887309727706308,
+            "bias": 0.002590673529698835,
+            "requant": null,
+            "min_prefix": -24960,
+            "max_prefix": 9465,
+            "max_abs_prefix": 24960,
+            "max_abs_acc": 23876
+          }
+        },
+        "float_val": {
+          "P": 0.7946818181818182,
+          "overall": 0.5399545454545455
+        },
+        "int8_val": {
+          "P": 0.795409090909091,
+          "overall": 0.5398863636363637,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 23755,
+          "P_correct": 17499
+        },
+        "delta_pts": {
+          "P": 0.07272727272727986,
+          "overall": -0.006818181818180058
+        },
+        "T4_4": true,
+        "wrapped_val": {
+          "P": 0.795409090909091,
+          "overall": 0.5398863636363637,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 23755,
+          "P_correct": 17499
+        },
+        "mismatches": {
+          "conv1": 0,
+          "conv2": 0,
+          "conv3": 0,
+          "dense1": 0,
+          "dense2": 0
+        },
+        "vectors": 1000,
+        "activation_vectors": 50
+      },
+      "sha256": {
+        "lean/RadioProof/Model/Step05.lean": "e0fa61a8ac1de0f300d008a0fc913d325cf5c507c6c4d2863cd1ce550efaf6e1",
+        "lean/RadioProof/Proofs/Step05.lean": "89f59f46e4a14efeefacf36acb52c8b3ea9709feac740eef2ea6a174ec07eb35",
+        "artifacts/int8/step_05/model.json": "9180fb5b245f92f945992e25c1ebf499e55bb19df78d01b5459f85f27e10753d",
+        "artifacts/int8/step_05/test_vectors.json": "440fe1a160c688746525af12d71c96b2d52c50949f74ce2cadb9056b3386bd47",
+        "artifacts/int8/step_05/validation.json": "4996b57ec163826bb8a8fa6506ac8564ff16acde192f28b8085a52b548722b39"
+      }
+    },
+    {
+      "build_seconds": 11.697696900002484,
+      "build_log": "\u2714 [4/26] Built RadioProof.Defs (457ms)\n\u2714 [6/26] Built RadioProof.Check (436ms)\n\u2714 [8/26] Built RadioProof.Defs:c.o (163ms)\n\u2714 [9/26] Built RadioProof.Check:c.o (199ms)\n\u2714 [10/26] Built RadioProof.Net (536ms)\n\u2714 [12/26] Built RadioProof.Bounds (712ms)\n\u2714 [14/26] Built RadioProof.Net:c.o (236ms)\n\u2714 [15/26] Built RadioProof.Model.Step06 (1.4s)\n\u2714 [17/26] Built Main (573ms)\n\u2714 [19/26] Built Main:c.o (321ms)\n\u2139 [20/26] Built RadioProof.Proofs.Step06 (2.2s)\ninfo: RadioProof/Proofs/Step06.lean:30:0: WIDTH conv1 18\ninfo: RadioProof/Proofs/Step06.lean:52:0: WIDTH conv2 20\ninfo: RadioProof/Proofs/Step06.lean:74:0: WIDTH conv3 18\ninfo: RadioProof/Proofs/Step06.lean:96:0: WIDTH dense1 20\ninfo: RadioProof/Proofs/Step06.lean:114:0: WIDTH dense2 17\ninfo: RadioProof/Proofs/Step06.lean:118:0: 'RadioProof.term_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:119:0: 'RadioProof.prefix_sum_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:120:0: 'RadioProof.prefix_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:121:0: 'RadioProof.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:122:0: 'RadioProof.interval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:123:0: 'RadioProof.layer_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:124:0: 'RadioProof.requant_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:125:0: 'RadioProof.Step06.layer1_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step06.lean:126:0: 'RadioProof.Step06.layer1_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:127:0: 'RadioProof.Step06.layer1_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:128:0: 'RadioProof.Step06.layer1_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:129:0: 'RadioProof.Step06.layer1_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:130:0: 'RadioProof.Step06.layer2_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step06.lean:131:0: 'RadioProof.Step06.layer2_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:132:0: 'RadioProof.Step06.layer2_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:133:0: 'RadioProof.Step06.layer2_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:134:0: 'RadioProof.Step06.layer2_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:135:0: 'RadioProof.Step06.layer3_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step06.lean:136:0: 'RadioProof.Step06.layer3_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:137:0: 'RadioProof.Step06.layer3_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:138:0: 'RadioProof.Step06.layer3_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:139:0: 'RadioProof.Step06.layer3_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:140:0: 'RadioProof.Step06.layer4_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step06.lean:141:0: 'RadioProof.Step06.layer4_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:142:0: 'RadioProof.Step06.layer4_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:143:0: 'RadioProof.Step06.layer4_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:144:0: 'RadioProof.Step06.layer4_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:145:0: 'RadioProof.Step06.layer5_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step06.lean:146:0: 'RadioProof.Step06.layer5_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:147:0: 'RadioProof.Step06.layer5_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step06.lean:148:0: 'RadioProof.Step06.layer5_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2714 [22/26] Built RadioProof (333ms)\n\u2714 [25/26] Built RadioProof.Model.Step06:c.o (7.1s)\n\u2714 [26/26] Built radioproof:exe (1.4s)\nBuild completed successfully (26 jobs).\n",
+      "run_seconds": 5.857363999995869,
+      "vectors": 1000,
+      "logits": 11000,
+      "logit_mismatches": 0,
+      "argmax_mismatches": 0,
+      "audits": {
+        "RadioProof.term_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_sum_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_enclosed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.check_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.interval_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.layer_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.requant_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer1_certificate": [],
+        "RadioProof.Step06.layer1_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer1_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer1_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer1_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer2_certificate": [],
+        "RadioProof.Step06.layer2_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer2_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer2_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer2_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer3_certificate": [],
+        "RadioProof.Step06.layer3_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer3_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer3_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer3_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer4_certificate": [],
+        "RadioProof.Step06.layer4_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer4_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer4_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer4_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer5_certificate": [],
+        "RadioProof.Step06.layer5_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer5_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step06.layer5_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "step": 6,
+      "seed": 1337,
+      "versions": {
+        "numpy": "2.5.5",
+        "torch": "2.16.0+cpu",
+        "matplotlib": "3.11.2",
+        "pytest": "9.2.0"
+      },
+      "python": "3.13.7",
+      "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+      "bounds": {
+        "conv1": {
+          "lo": -77759,
+          "hi": 77281,
+          "bits": 18,
+          "box": [
+            -128,
+            127
+          ],
+          "multiplier": 2072386594,
+          "observed_bits": 18
+        },
+        "conv2": {
+          "lo": -366853,
+          "hi": 240370,
+          "bits": 20,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1948780956,
+          "observed_bits": 18
+        },
+        "conv3": {
+          "lo": -94591,
+          "hi": 91994,
+          "bits": 18,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1807261543,
+          "observed_bits": 16
+        },
+        "dense1": {
+          "lo": -422410,
+          "hi": 340327,
+          "bits": 20,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1966789453,
+          "observed_bits": 19
+        },
+        "dense2": {
+          "lo": -62774,
+          "hi": 23041,
+          "bits": 17,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": null,
+          "observed_bits": 16
+        }
+      },
+      "lean_widths": {
+        "conv1": 18,
+        "conv2": 20,
+        "conv3": 18,
+        "dense1": 20,
+        "dense2": 17
+      },
+      "validation": {
+        "seed": 1337,
+        "smoke": false,
+        "python": "3.13.7",
+        "versions": {
+          "numpy": "2.5.5",
+          "torch": "2.16.0+cpu",
+          "matplotlib": "3.11.2",
+          "pytest": "9.2.0"
+        },
+        "checkpoint_sha256": "7ef81fc4a0823c19ac59e76126ec770fd70ba4a1df4697016a50e1d94337001c",
+        "split_sha256": "934f7eb0c30032810c97d4621ffa22823aa8a5739a4dd9079b9b3579e160b473",
+        "fold_samples": 1000,
+        "fold_max_abs": 8.881784197001252e-14,
+        "calibration_samples": 8192,
+        "s_in": 0.00015824650392288298,
+        "hidden_scales": [
+          0.033796705601440324,
+          0.03374189748209598,
+          0.044270522719878726,
+          0.30855631459223476
+        ],
+        "layers": {
+          "conv1": {
+            "input": 0.00015824650392288298,
+            "weight": 0.8050839856188181,
+            "bias": 0.00012740172608847856,
+            "requant": {
+              "M": 2072386594,
+              "sh": 39
+            },
+            "min_prefix": -59636,
+            "max_prefix": 65868,
+            "max_abs_prefix": 65868,
+            "max_abs_acc": 65868
+          },
+          "conv2": {
+            "input": 0.033796705601440324,
+            "weight": 0.003539063286297785,
+            "bias": 0.00011960867999187215,
+            "requant": {
+              "M": 1948780956,
+              "sh": 39
+            },
+            "min_prefix": -113972,
+            "max_prefix": 71009,
+            "max_abs_prefix": 113972,
+            "max_abs_acc": 113972
+          },
+          "conv3": {
+            "input": 0.03374189748209598,
+            "weight": 0.01725267001981009,
+            "bias": 0.0005821378231008629,
+            "requant": {
+              "M": 1807261543,
+              "sh": 37
+            },
+            "min_prefix": -27896,
+            "max_prefix": 17501,
+            "max_abs_prefix": 27896,
+            "max_abs_acc": 19601
+          },
+          "dense1": {
+            "input": 0.044270522719878726,
+            "weight": 0.012467455676221472,
+            "bias": 0.0005519407797732436,
+            "requant": {
+              "M": 1966789453,
+              "sh": 40
+            },
+            "min_prefix": -141543,
+            "max_prefix": 83520,
+            "max_abs_prefix": 141543,
+            "max_abs_acc": 141378
+          },
+          "dense2": {
+            "input": 0.30855631459223476,
+            "weight": 0.010291667435112901,
+            "bias": 0.0031755589747873543,
+            "requant": null,
+            "min_prefix": -22867,
+            "max_prefix": 8629,
+            "max_abs_prefix": 22867,
+            "max_abs_acc": 21918
+          }
+        },
+        "float_val": {
+          "P": 0.804,
+          "overall": 0.546409090909091
+        },
+        "int8_val": {
+          "P": 0.8055454545454546,
+          "overall": 0.5459090909090909,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 24020,
+          "P_correct": 17722
+        },
+        "delta_pts": {
+          "P": 0.15454545454545165,
+          "overall": -0.050000000000005596
+        },
+        "T4_4": true,
+        "wrapped_val": {
+          "P": 0.8055454545454546,
+          "overall": 0.5459090909090909,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 24020,
+          "P_correct": 17722
+        },
+        "mismatches": {
+          "conv1": 0,
+          "conv2": 0,
+          "conv3": 0,
+          "dense1": 0,
+          "dense2": 0
+        },
+        "vectors": 1000,
+        "activation_vectors": 50
+      },
+      "sha256": {
+        "lean/RadioProof/Model/Step06.lean": "be16e73e648ead53e44e2fb446fa83f567fd112d090c787dc57bfd78f0f58d18",
+        "lean/RadioProof/Proofs/Step06.lean": "8c3d35789bf6e49fcf2215c33ffcc6b29284b20a48eff65e48e172e49473dc36",
+        "artifacts/int8/step_06/model.json": "f1ea05f35a388e17e1d66f64f381a7f3727dae39997d947b815b66adae22e853",
+        "artifacts/int8/step_06/test_vectors.json": "a4e9c17993edddc78eadb66c3347f2ef1b4b62070ca5530e6c909708a142c1b6",
+        "artifacts/int8/step_06/validation.json": "c14b9a07aea49bb2fb4e1dd2e19c4ac150a4e777a858d7cc53ec4e71cc6071b7"
+      }
+    },
+    {
+      "build_seconds": 118.96110279999994,
+      "build_log": "\u2714 [4/26] Built RadioProof.Check (1.1s)\n\u2714 [6/26] Built RadioProof.Defs (1.2s)\n\u2714 [8/26] Built RadioProof.Net (1.2s)\n\u2714 [10/26] Built RadioProof.Bounds (1.7s)\n\u2714 [12/26] Built RadioProof.Model.Step07 (2.6s)\n\u2714 [14/26] Built Main (1.6s)\n\u2714 [16/26] Built RadioProof.Defs:c.o (7.1s)\n\u2714 [17/26] Built RadioProof.Check:c.o (7.2s)\n\u2714 [18/26] Built RadioProof.Net:c.o (5.9s)\n\u2714 [19/26] Built Main:c.o (1.8s)\n\u2139 [20/26] Built RadioProof.Proofs.Step07 (3.8s)\ninfo: RadioProof/Proofs/Step07.lean:30:0: WIDTH conv1 18\ninfo: RadioProof/Proofs/Step07.lean:52:0: WIDTH conv2 20\ninfo: RadioProof/Proofs/Step07.lean:74:0: WIDTH conv3 18\ninfo: RadioProof/Proofs/Step07.lean:96:0: WIDTH dense1 21\ninfo: RadioProof/Proofs/Step07.lean:114:0: WIDTH dense2 17\ninfo: RadioProof/Proofs/Step07.lean:118:0: 'RadioProof.term_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:119:0: 'RadioProof.prefix_sum_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:120:0: 'RadioProof.prefix_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:121:0: 'RadioProof.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:122:0: 'RadioProof.interval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:123:0: 'RadioProof.layer_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:124:0: 'RadioProof.requant_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:125:0: 'RadioProof.Step07.layer1_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step07.lean:126:0: 'RadioProof.Step07.layer1_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:127:0: 'RadioProof.Step07.layer1_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:128:0: 'RadioProof.Step07.layer1_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:129:0: 'RadioProof.Step07.layer1_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:130:0: 'RadioProof.Step07.layer2_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step07.lean:131:0: 'RadioProof.Step07.layer2_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:132:0: 'RadioProof.Step07.layer2_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:133:0: 'RadioProof.Step07.layer2_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:134:0: 'RadioProof.Step07.layer2_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:135:0: 'RadioProof.Step07.layer3_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step07.lean:136:0: 'RadioProof.Step07.layer3_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:137:0: 'RadioProof.Step07.layer3_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:138:0: 'RadioProof.Step07.layer3_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:139:0: 'RadioProof.Step07.layer3_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:140:0: 'RadioProof.Step07.layer4_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step07.lean:141:0: 'RadioProof.Step07.layer4_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:142:0: 'RadioProof.Step07.layer4_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:143:0: 'RadioProof.Step07.layer4_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:144:0: 'RadioProof.Step07.layer4_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:145:0: 'RadioProof.Step07.layer5_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step07.lean:146:0: 'RadioProof.Step07.layer5_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:147:0: 'RadioProof.Step07.layer5_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step07.lean:148:0: 'RadioProof.Step07.layer5_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2714 [22/26] Built RadioProof (975ms)\n\u2714 [25/26] Built RadioProof.Model.Step07:c.o (13s)\n\u2714 [26/26] Built radioproof:exe (6.2s)\nBuild completed successfully (26 jobs).\n",
+      "run_seconds": 7.199131599998509,
+      "vectors": 1000,
+      "logits": 11000,
+      "logit_mismatches": 0,
+      "argmax_mismatches": 0,
+      "audits": {
+        "RadioProof.term_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_sum_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_enclosed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.check_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.interval_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.layer_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.requant_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer1_certificate": [],
+        "RadioProof.Step07.layer1_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer1_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer1_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer1_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer2_certificate": [],
+        "RadioProof.Step07.layer2_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer2_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer2_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer2_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer3_certificate": [],
+        "RadioProof.Step07.layer3_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer3_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer3_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer3_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer4_certificate": [],
+        "RadioProof.Step07.layer4_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer4_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer4_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer4_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer5_certificate": [],
+        "RadioProof.Step07.layer5_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer5_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step07.layer5_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "step": 7,
+      "seed": 1337,
+      "versions": {
+        "numpy": "2.5.5",
+        "torch": "2.16.0+cpu",
+        "matplotlib": "3.11.2",
+        "pytest": "9.2.0"
+      },
+      "python": "3.13.7",
+      "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+      "bounds": {
+        "conv1": {
+          "lo": -80520,
+          "hi": 80130,
+          "bits": 18,
+          "box": [
+            -128,
+            127
+          ],
+          "multiplier": 1863904335,
+          "observed_bits": 18
+        },
+        "conv2": {
+          "lo": -364584,
+          "hi": 189476,
+          "bits": 20,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1078253517,
+          "observed_bits": 18
+        },
+        "conv3": {
+          "lo": -121769,
+          "hi": 98950,
+          "bits": 18,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 2097277449,
+          "observed_bits": 17
+        },
+        "dense1": {
+          "lo": -601417,
+          "hi": 412670,
+          "bits": 21,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 2049245231,
+          "observed_bits": 19
+        },
+        "dense2": {
+          "lo": -55661,
+          "hi": 18467,
+          "bits": 17,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": null,
+          "observed_bits": 16
+        }
+      },
+      "lean_widths": {
+        "conv1": 18,
+        "conv2": 20,
+        "conv3": 18,
+        "dense1": 21,
+        "dense2": 17
+      },
+      "validation": {
+        "seed": 1337,
+        "smoke": false,
+        "python": "3.13.7",
+        "versions": {
+          "numpy": "2.5.5",
+          "torch": "2.16.0+cpu",
+          "matplotlib": "3.11.2",
+          "pytest": "9.2.0"
+        },
+        "checkpoint_sha256": "60d0d969a8373e5a009186dfa9070c083068656fcaf1f3c0b2b121e654336dbe",
+        "split_sha256": "934f7eb0c30032810c97d4621ffa22823aa8a5739a4dd9079b9b3579e160b473",
+        "fold_samples": 1000,
+        "fold_max_abs": 2.1671553440683056e-13,
+        "calibration_samples": 8192,
+        "s_in": 0.00015824650392288298,
+        "hidden_scales": [
+          0.035243852073196594,
+          0.035007467625937774,
+          0.056384500579805534,
+          0.2712373269526511
+        ],
+        "layers": {
+          "conv1": {
+            "input": 0.00015824650392288298,
+            "weight": 0.7550975011020319,
+            "bias": 0.00011949153967030183,
+            "requant": {
+              "M": 1863904335,
+              "sh": 39
+            },
+            "min_prefix": -61614,
+            "max_prefix": 66921,
+            "max_abs_prefix": 66921,
+            "max_abs_acc": 66921
+          },
+          "conv2": {
+            "input": 0.035243852073196594,
+            "weight": 0.003896353702072662,
+            "bias": 0.0001373225135007008,
+            "requant": {
+              "M": 1078253517,
+              "sh": 38
+            },
+            "min_prefix": -107012,
+            "max_prefix": 48542,
+            "max_abs_prefix": 107012,
+            "max_abs_acc": 107012
+          },
+          "conv3": {
+            "input": 0.035007467625937774,
+            "weight": 0.01228895896371903,
+            "bias": 0.0004302053330788718,
+            "requant": {
+              "M": 2097277449,
+              "sh": 38
+            },
+            "min_prefix": -35217,
+            "max_prefix": 20243,
+            "max_abs_prefix": 35217,
+            "max_abs_acc": 21220
+          },
+          "dense1": {
+            "input": 0.056384500579805534,
+            "weight": 0.008965692182225505,
+            "bias": 0.0005055260760470519,
+            "requant": {
+              "M": 2049245231,
+              "sh": 40
+            },
+            "min_prefix": -159357,
+            "max_prefix": 87385,
+            "max_abs_prefix": 159357,
+            "max_abs_acc": 159354
+          },
+          "dense2": {
+            "input": 0.2712373269526511,
+            "weight": 0.012444165747935377,
+            "bias": 0.0033753222536257303,
+            "requant": null,
+            "min_prefix": -19918,
+            "max_prefix": 9068,
+            "max_abs_prefix": 19918,
+            "max_abs_acc": 19918
+          }
+        },
+        "float_val": {
+          "P": 0.8075909090909091,
+          "overall": 0.5444772727272728
+        },
+        "int8_val": {
+          "P": 0.803409090909091,
+          "overall": 0.5433181818181818,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 23906,
+          "P_correct": 17675
+        },
+        "delta_pts": {
+          "P": -0.41818181818181754,
+          "overall": -0.11590909090909429
+        },
+        "T4_4": true,
+        "wrapped_val": {
+          "P": 0.803409090909091,
+          "overall": 0.5433181818181818,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 23906,
+          "P_correct": 17675
+        },
+        "mismatches": {
+          "conv1": 0,
+          "conv2": 0,
+          "conv3": 0,
+          "dense1": 0,
+          "dense2": 0
+        },
+        "vectors": 1000,
+        "activation_vectors": 50
+      },
+      "sha256": {
+        "lean/RadioProof/Model/Step07.lean": "7d3f3ac088e996d4971108b233647c9ead9735b8809c647bb7e1db21a5925518",
+        "lean/RadioProof/Proofs/Step07.lean": "9a5a144232e100cfa88c5e7088e76d723e7be193f8c71190694074a3120fedee",
+        "artifacts/int8/step_07/model.json": "704044e90f5d0e7d4193a05fa8452586fab6871e0190f12c1bfea9779ad9bc60",
+        "artifacts/int8/step_07/test_vectors.json": "74d193ea9950d98f39e8b5764c2877d4cbbcc7959eb4ee7085a83ba0c79fbce4",
+        "artifacts/int8/step_07/validation.json": "9a010ac9625cf02e2566efdd40b6648505e092cddecd93926cf012b11473e539"
+      }
+    },
+    {
+      "build_seconds": 8.330403399995703,
+      "build_log": "\u2714 [4/26] Built RadioProof.Defs (447ms)\n\u2714 [6/26] Built RadioProof.Check (447ms)\n\u2714 [8/26] Built RadioProof.Defs:c.o (172ms)\n\u2714 [9/26] Built RadioProof.Check:c.o (226ms)\n\u2714 [10/26] Built RadioProof.Net (556ms)\n\u2714 [12/26] Built RadioProof.Bounds (702ms)\n\u2714 [14/26] Built RadioProof.Net:c.o (230ms)\n\u2714 [15/26] Built RadioProof.Model.Step08 (968ms)\n\u2714 [17/26] Built Main (587ms)\n\u2714 [19/26] Built Main:c.o (354ms)\n\u2139 [20/26] Built RadioProof.Proofs.Step08 (1.4s)\ninfo: RadioProof/Proofs/Step08.lean:30:0: WIDTH conv1 18\ninfo: RadioProof/Proofs/Step08.lean:52:0: WIDTH conv2 20\ninfo: RadioProof/Proofs/Step08.lean:74:0: WIDTH conv3 18\ninfo: RadioProof/Proofs/Step08.lean:96:0: WIDTH dense1 20\ninfo: RadioProof/Proofs/Step08.lean:114:0: WIDTH dense2 18\ninfo: RadioProof/Proofs/Step08.lean:118:0: 'RadioProof.term_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:119:0: 'RadioProof.prefix_sum_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:120:0: 'RadioProof.prefix_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:121:0: 'RadioProof.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:122:0: 'RadioProof.interval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:123:0: 'RadioProof.layer_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:124:0: 'RadioProof.requant_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:125:0: 'RadioProof.Step08.layer1_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step08.lean:126:0: 'RadioProof.Step08.layer1_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:127:0: 'RadioProof.Step08.layer1_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:128:0: 'RadioProof.Step08.layer1_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:129:0: 'RadioProof.Step08.layer1_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:130:0: 'RadioProof.Step08.layer2_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step08.lean:131:0: 'RadioProof.Step08.layer2_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:132:0: 'RadioProof.Step08.layer2_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:133:0: 'RadioProof.Step08.layer2_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:134:0: 'RadioProof.Step08.layer2_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:135:0: 'RadioProof.Step08.layer3_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step08.lean:136:0: 'RadioProof.Step08.layer3_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:137:0: 'RadioProof.Step08.layer3_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:138:0: 'RadioProof.Step08.layer3_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:139:0: 'RadioProof.Step08.layer3_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:140:0: 'RadioProof.Step08.layer4_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step08.lean:141:0: 'RadioProof.Step08.layer4_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:142:0: 'RadioProof.Step08.layer4_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:143:0: 'RadioProof.Step08.layer4_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:144:0: 'RadioProof.Step08.layer4_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:145:0: 'RadioProof.Step08.layer5_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Step08.lean:146:0: 'RadioProof.Step08.layer5_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:147:0: 'RadioProof.Step08.layer5_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Step08.lean:148:0: 'RadioProof.Step08.layer5_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\n\u2714 [22/26] Built RadioProof (330ms)\n\u2714 [25/26] Built RadioProof.Model.Step08:c.o (4.2s)\n\u2714 [26/26] Built radioproof:exe (1.4s)\nBuild completed successfully (26 jobs).\n",
+      "run_seconds": 4.542550099999062,
+      "vectors": 1000,
+      "logits": 11000,
+      "logit_mismatches": 0,
+      "argmax_mismatches": 0,
+      "audits": {
+        "RadioProof.term_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_sum_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_enclosed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.check_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.interval_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.layer_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.requant_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer1_certificate": [],
+        "RadioProof.Step08.layer1_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer1_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer1_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer1_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer2_certificate": [],
+        "RadioProof.Step08.layer2_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer2_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer2_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer2_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer3_certificate": [],
+        "RadioProof.Step08.layer3_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer3_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer3_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer3_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer4_certificate": [],
+        "RadioProof.Step08.layer4_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer4_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer4_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer4_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer5_certificate": [],
+        "RadioProof.Step08.layer5_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer5_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Step08.layer5_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "step": 8,
+      "seed": 1337,
+      "versions": {
+        "numpy": "2.5.5",
+        "torch": "2.16.0+cpu",
+        "matplotlib": "3.11.2",
+        "pytest": "9.2.0"
+      },
+      "python": "3.13.7",
+      "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+      "bounds": {
+        "conv1": {
+          "lo": -76574,
+          "hi": 74131,
+          "bits": 18,
+          "box": [
+            -128,
+            127
+          ],
+          "multiplier": 1948110585,
+          "observed_bits": 17
+        },
+        "conv2": {
+          "lo": -333691,
+          "hi": 143686,
+          "bits": 20,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1166813574,
+          "observed_bits": 18
+        },
+        "conv3": {
+          "lo": -96903,
+          "hi": 76272,
+          "bits": 18,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1517196375,
+          "observed_bits": 16
+        },
+        "dense1": {
+          "lo": -455722,
+          "hi": 302997,
+          "bits": 20,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1156332670,
+          "observed_bits": 18
+        },
+        "dense2": {
+          "lo": -68964,
+          "hi": 19302,
+          "bits": 18,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": null,
+          "observed_bits": 16
+        }
+      },
+      "lean_widths": {
+        "conv1": 18,
+        "conv2": 20,
+        "conv3": 18,
+        "dense1": 20,
+        "dense2": 18
+      },
+      "validation": {
+        "seed": 1337,
+        "smoke": false,
+        "python": "3.13.7",
+        "versions": {
+          "numpy": "2.5.5",
+          "torch": "2.16.0+cpu",
+          "matplotlib": "3.11.2",
+          "pytest": "9.2.0"
+        },
+        "checkpoint_sha256": "3958f862cb74b16f1b78a08b960b9f1fbec2eaac57db75647c2a94a6f0dc982b",
+        "split_sha256": "934f7eb0c30032810c97d4621ffa22823aa8a5739a4dd9079b9b3579e160b473",
+        "fold_samples": 1000,
+        "fold_max_abs": 1.794120407794253e-13,
+        "calibration_samples": 8192,
+        "s_in": 0.00015824650392288298,
+        "hidden_scales": [
+          0.036956270407880853,
+          0.03968834258485715,
+          0.05206374391736434,
+          0.27718430362772195
+        ],
+        "layers": {
+          "conv1": {
+            "input": 0.00015824650392288298,
+            "weight": 0.8275567535632065,
+            "bias": 0.00013095796304914825,
+            "requant": {
+              "M": 1948110585,
+              "sh": 39
+            },
+            "min_prefix": -58102,
+            "max_prefix": 60578,
+            "max_abs_prefix": 60578,
+            "max_abs_acc": 60578
+          },
+          "conv2": {
+            "input": 0.036956270407880853,
+            "weight": 0.004558652252566499,
+            "bias": 0.0001684707853413427,
+            "requant": {
+              "M": 1166813574,
+              "sh": 38
+            },
+            "min_prefix": -99039,
+            "max_prefix": 42723,
+            "max_abs_prefix": 99039,
+            "max_abs_acc": 99039
+          },
+          "conv3": {
+            "input": 0.03968834258485715,
+            "weight": 0.014481194577134596,
+            "bias": 0.0005747346114152934,
+            "requant": {
+              "M": 1517196375,
+              "sh": 37
+            },
+            "min_prefix": -19955,
+            "max_prefix": 14695,
+            "max_abs_prefix": 19955,
+            "max_abs_acc": 19123
+          },
+          "dense1": {
+            "input": 0.05206374391736434,
+            "weight": 0.011198148014038567,
+            "bias": 0.000583017510551646,
+            "requant": {
+              "M": 1156332670,
+              "sh": 39
+            },
+            "min_prefix": -117075,
+            "max_prefix": 83921,
+            "max_abs_prefix": 117075,
+            "max_abs_acc": 116575
+          },
+          "dense2": {
+            "input": 0.27718430362772195,
+            "weight": 0.011301647021075872,
+            "bias": 0.0031326391593832336,
+            "requant": null,
+            "min_prefix": -24012,
+            "max_prefix": 10286,
+            "max_abs_prefix": 24012,
+            "max_abs_acc": 24012
+          }
+        },
+        "float_val": {
+          "P": 0.7445454545454545,
+          "overall": 0.5085909090909091
+        },
+        "int8_val": {
+          "P": 0.7351363636363636,
+          "overall": 0.5027045454545455,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 22119,
+          "P_correct": 16173
+        },
+        "delta_pts": {
+          "P": -0.9409090909090922,
+          "overall": -0.5886363636363634
+        },
+        "T4_4": true,
+        "wrapped_val": {
+          "P": 0.7351363636363636,
+          "overall": 0.5027045454545455,
+          "samples": 44000,
+          "P_samples": 22000,
+          "correct": 22119,
+          "P_correct": 16173
+        },
+        "mismatches": {
+          "conv1": 0,
+          "conv2": 0,
+          "conv3": 0,
+          "dense1": 0,
+          "dense2": 0
+        },
+        "vectors": 1000,
+        "activation_vectors": 50
+      },
+      "sha256": {
+        "lean/RadioProof/Model/Step08.lean": "ffd89dd4254d51ca40d018e1824d4d5aeadea0b44d83b087fd29ba319feb8c27",
+        "lean/RadioProof/Proofs/Step08.lean": "1cdd334e5d417cd908639f4c4f5b5c7210c7d096c23193a525e7c4b6eeb60650",
+        "artifacts/int8/step_08/model.json": "b3dafd32d5757d12d65209cfae5ff8be7db3dd3e24dfa5b9ee6184116d182f18",
+        "artifacts/int8/step_08/test_vectors.json": "1fcdfbbf9e7e8e798199ffa177dffeb3251a7d0770261812172c544fd5a71f09",
+        "artifacts/int8/step_08/validation.json": "d11047c8c82df2b06f4172f779d838bce62750c6f5a3edcc59f1aa481506c84a"
+      }
+    }
+  ],
+  "plots": [
+    "params_vs_val_p.png",
+    "proven_width_vs_channels.png",
+    "observed_vs_proven.png"
+  ],
+  "model_count": 9,
+  "layer_count": 45,
+  "vectors": 9000,
+  "logits": 99000,
+  "longest_build_seconds": 118.96110279999994
+}

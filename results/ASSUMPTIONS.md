@@ -110,3 +110,16 @@ partition membership and keeps the full training scale separate.
 - MACs per input count every convolution kernel coefficient at every
   pre-pooling position (including padded positions) and every dense weight.
   Count trainable parameters including biases and BN affine parameters.
+
+## Phase 8
+
+- Include the rejected terminal checkpoint for comparison. Keep the Phase 7
+  selection and float validation and test scores frozen. Report INT8 validation
+  separately so quantization cannot change the pruning decision.
+- Measure signed extrema over every MAC prefix, including the initial bias,
+  across the validation set. Use the smallest signed width containing both
+  extrema to account for the asymmetric limits of two's complement.
+- Use three CPU threads for integer validation and aggregate batches in order.
+  Build each model and its layer proofs in an isolated copy with fresh Lake
+  output to measure the full per-model budget and preserve baseline imports.
+  Smoke runs use separate artifacts and do not contribute to the results.

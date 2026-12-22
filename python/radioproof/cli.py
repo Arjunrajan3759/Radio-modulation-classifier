@@ -9,9 +9,21 @@ def main() -> None:
     parser.add_argument("--smoke", action="store_true", help="request a short run")
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("export-lean", help="generate the Lean baseline from the INT8 model")
+    trajectory = commands.add_parser("trajectory", help="run Phase 8 from the frozen pruning log")
+    trajectory.add_argument("--summarize", action="store_true", help="use completed verification runs")
     for name in ("verify-data", "prepare", "train", "prune", "export", "bounds", "report"):
         commands.add_parser(name)
     args = parser.parse_args()
+    if args.command == "trajectory":
+        from .trajectory import run_trajectory, summarize
+
+        if args.summarize and args.smoke:
+            parser.error("--summarize requires the full trajectory")
+        if args.summarize:
+            summarize()
+        else:
+            run_trajectory(smoke=args.smoke)
+        return
     if args.command == "prune":
         from .prune import prune
 

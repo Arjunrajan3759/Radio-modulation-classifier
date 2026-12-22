@@ -85,7 +85,7 @@ Order is chosen to de-risk early: the full train-to-proof pipeline runs on the *
 - **Decision point:** the 3-point tolerance is a human choice; if the trajectory shows a sharp cliff or none at all, report the curve before choosing anything else.
 
 ## Phase 8 — Quantize, run and prove the pruned models
-- [ ] done
+- [x] done
 - **Goal:** apply Phases 4-6 to the trajectory and produce the width-vs-size result.
 - **Tasks:** for baseline, selected and (if the Lean time budget allows) every trajectory step: export INT8, check bit-exactness, run the proofs, and build the tables and plots (params vs val P; proven width vs channel count; observed vs proven width).
 - **Exit criterion:** T8.* pass.

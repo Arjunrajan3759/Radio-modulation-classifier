@@ -24,14 +24,14 @@ def requant(acc, M, sh):
     return np.clip((wide * M + offset) // (1 << sh), 0, 127).astype(np.int8)
 
 
-def accumulate(rows, weights, bias, wrap):
+def accumulate(rows, weights, bias, wrap, *, extrema=None):
     """Ordered prefix sums. INT64 is exact here by the fan-in and operand limits."""
     dtype = np.int32 if wrap else np.int64
     nout, fan = weights.shape
     if fan * 128 * 127 + 2**31 >= 2**63:
         raise OverflowError("Reference accumulator would require wider integers")
     out = np.empty((len(rows), nout), dtype=dtype)
-    peak = max(abs(int(bias.min())), abs(int(bias.max())))
+    low, high = int(bias.min()), int(bias.max())
     # Tile output positions to bound temporary storage for every MAC prefix.
     step = max(1, 524288 // (fan * nout))
     for start in range(0, len(rows), step):
@@ -39,12 +39,14 @@ def accumulate(rows, weights, bias, wrap):
         terms = np.multiply(tile[:, None, :], weights[None, :, :], dtype=dtype)
         terms[:, :, 0] += bias.astype(dtype, copy=False)
         np.add.accumulate(terms, axis=2, dtype=dtype, out=terms)
-        peak = max(peak, abs(int(terms.min())), abs(int(terms.max())))
+        low, high = min(low, int(terms.min())), max(high, int(terms.max()))
         out[start:start + step] = terms[:, :, -1]
-    return out, peak
+    if extrema is not None:
+        extrema.update(min_prefix=low, max_prefix=high)
+    return out, max(abs(low), abs(high))
 
 
-def forward(layers, inputs, *, wrap=False):
+def forward(layers, inputs, *, wrap=False, signed=False):
     """Run quantized inputs through integer MACs, returning all layer outputs."""
     x = integers(inputs, -128, 127)
     if x.shape[1:] != (2, 128) or len(layers) != len(NAMES):
@@ -62,10 +64,12 @@ def forward(layers, inputs, *, wrap=False):
             rows = windows.transpose(0, 2, 1, 3).reshape(-1, layer["in_ch"] * layer["k"])
         else:
             rows = x.reshape(batch, -1)
-        acc, peak = accumulate(rows, weights.reshape(len(bias), -1), bias, wrap)
+        limits = {}
+        acc, peak = accumulate(rows, weights.reshape(len(bias), -1), bias, wrap,
+                               extrema=limits if signed else None)
         if conv:
             acc = acc.reshape(batch, -1, len(bias)).transpose(0, 2, 1)
-        observed[name] = {"max_abs_prefix": peak,
+        observed[name] = {**limits, "max_abs_prefix": peak,
                           "max_abs_acc": max(abs(int(acc.min())), abs(int(acc.max())))}
         if "requant" in layer:
             x = requant(acc, **layer["requant"])
