@@ -73,3 +73,19 @@ partition membership and keeps the full training scale separate.
   limits it to those 50 inputs, 5% of the full vector suite.
 - T5.3 uses `--mutate` to increment one final dense weight in memory.
   This isolates the effect on a single logit and preserves the files.
+
+# Phase 6
+
+- Theorems quantify over equal-length lists of weights and inputs and
+  every natural prefix length. Length zero includes the bias. Taking
+  beyond the fan-in gives the full sum. Convolution padding is covered
+  because zero belongs to both input boxes.
+- The generated proofs import the Phase 5 neuron lists and use the
+  multipliers from the same Lean network. The Python export remains
+  trusted. The proof concerns arithmetic in the stated boxes and does
+  not establish equivalence of the executable to the mathematical model.
+- Build both the library and executable by default so plain `lake build`
+  checks the certificates. Measure a fresh copy without Lake caches.
+- For T6.9, deliberately corrupt one zero coefficient beyond the INT8
+  range in a separate Lean definition and an in-memory Python copy.
+  This is a rejection test for the width checker, not an exportable model.

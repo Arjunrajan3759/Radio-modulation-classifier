@@ -1,0 +1,335 @@
+{
+  "seed": 1337,
+  "python": "3.13.7",
+  "lean": "Lean (version 4.37.1, x86_64-w64-windows-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "versions": {
+    "numpy": "2.5.5",
+    "torch": "2.16.0+cpu",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0"
+  },
+  "sha256": {
+    "artifacts/int8/baseline/model.json": "2de3dd7ee805eafc365b373c914fe6a8ee6f69deb8f0baa1a93f91b1290eea6b",
+    "lean/RadioProof/Model/Baseline.lean": "c0d4004cb8cc56e12b94dca0fe8549c4ce40efc5efa3c5b133f383415b8e2032",
+    "lean/RadioProof/Proofs/Baseline.lean": "c0639c56aa967dd81fed0c6adb6ec56423ea1f87606d2a950c9c5a13d398a1b6",
+    "lean/RadioProof/Bounds.lean": "6426e222ead9bbb82c52f5c9c4db379c7c4637b24624b2adc29625635643fd01",
+    "lean/RadioProof/Check.lean": "ab120c7a8a58ced3fa899372257d435717a06bdde3192fdaaf31097f80d7a01d"
+  },
+  "gates": {
+    "T6.1": {
+      "seconds": 134.11755260000064,
+      "output": "\u2714 [4/26] Built RadioProof.Defs (1.3s)\n\u2714 [6/26] Built RadioProof.Check (1.3s)\n\u2714 [8/26] Built RadioProof.Check:c.o (631ms)\n\u2714 [9/26] Built RadioProof.Defs:c.o (704ms)\n\u2714 [10/26] Built RadioProof.Net (1.8s)\n\u2714 [12/26] Built RadioProof.Bounds (2.3s)\n\u2714 [14/26] Built RadioProof.Net:c.o (788ms)\n\u2714 [15/26] Built RadioProof.Model.Baseline (17s)\n\u2714 [17/26] Built Main (1.8s)\n\u2714 [19/26] Built Main:c.o (1.0s)\n\u2139 [20/26] Built RadioProof.Proofs.Baseline (25s)\ninfo: RadioProof/Proofs/Baseline.lean:30:0: WIDTH conv1 18\ninfo: RadioProof/Proofs/Baseline.lean:52:0: WIDTH conv2 20\ninfo: RadioProof/Proofs/Baseline.lean:74:0: WIDTH conv3 19\ninfo: RadioProof/Proofs/Baseline.lean:96:0: WIDTH dense1 21\ninfo: RadioProof/Proofs/Baseline.lean:114:0: WIDTH dense2 18\ninfo: RadioProof/Proofs/Baseline.lean:134:0: 'RadioProof.term_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:135:0: 'RadioProof.prefix_sum_mem_range' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:136:0: 'RadioProof.prefix_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:137:0: 'RadioProof.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:138:0: 'RadioProof.interval_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:139:0: 'RadioProof.layer_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:140:0: 'RadioProof.requant_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:141:0: 'RadioProof.Baseline.layer1_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:142:0: 'RadioProof.Baseline.layer1_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:143:0: 'RadioProof.Baseline.layer1_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:144:0: 'RadioProof.Baseline.layer1_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:145:0: 'RadioProof.Baseline.layer1_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:146:0: 'RadioProof.Baseline.layer2_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:147:0: 'RadioProof.Baseline.layer2_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:148:0: 'RadioProof.Baseline.layer2_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:149:0: 'RadioProof.Baseline.layer2_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:150:0: 'RadioProof.Baseline.layer2_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:151:0: 'RadioProof.Baseline.layer3_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:152:0: 'RadioProof.Baseline.layer3_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:153:0: 'RadioProof.Baseline.layer3_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:154:0: 'RadioProof.Baseline.layer3_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:155:0: 'RadioProof.Baseline.layer3_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:156:0: 'RadioProof.Baseline.layer4_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:157:0: 'RadioProof.Baseline.layer4_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:158:0: 'RadioProof.Baseline.layer4_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:159:0: 'RadioProof.Baseline.layer4_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:160:0: 'RadioProof.Baseline.layer4_requant_int64_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:161:0: 'RadioProof.Baseline.layer5_certificate' does not depend on any axioms\ninfo: RadioProof/Proofs/Baseline.lean:162:0: 'RadioProof.Baseline.layer5_int32_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:163:0: 'RadioProof.Baseline.layer5_width_safe' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:164:0: 'RadioProof.Baseline.layer5_interval' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: RadioProof/Proofs/Baseline.lean:165:0: 'RadioProof.Baseline.layer1_witness' depends on axioms: [propext, Classical.choice]\ninfo: RadioProof/Proofs/Baseline.lean:166:0: 'RadioProof.Baseline.layer3_tamper_rejected' does not depend on any axioms\n\u2714 [22/26] Built RadioProof (1.2s)\n\u2714 [25/26] Built RadioProof.Model.Baseline:c.o (106s)\n\u2714 [26/26] Built radioproof:exe (4.2s)\nBuild completed successfully (26 jobs).\n"
+    },
+    "T6.2": [
+      "RadioProof.term_mem_range",
+      "RadioProof.prefix_sum_mem_range",
+      "RadioProof.prefix_enclosed",
+      "RadioProof.check_sound",
+      "RadioProof.layer_sound",
+      "RadioProof.interval_sound",
+      "RadioProof.requant_sound"
+    ],
+    "T6.3": [
+      "RadioProof.Baseline.layer1_certificate",
+      "RadioProof.Baseline.layer1_int32_safe",
+      "RadioProof.Baseline.layer1_width_safe",
+      "RadioProof.Baseline.layer1_interval",
+      "RadioProof.Baseline.layer2_certificate",
+      "RadioProof.Baseline.layer2_int32_safe",
+      "RadioProof.Baseline.layer2_width_safe",
+      "RadioProof.Baseline.layer2_interval",
+      "RadioProof.Baseline.layer3_certificate",
+      "RadioProof.Baseline.layer3_int32_safe",
+      "RadioProof.Baseline.layer3_width_safe",
+      "RadioProof.Baseline.layer3_interval",
+      "RadioProof.Baseline.layer4_certificate",
+      "RadioProof.Baseline.layer4_int32_safe",
+      "RadioProof.Baseline.layer4_width_safe",
+      "RadioProof.Baseline.layer4_interval",
+      "RadioProof.Baseline.layer5_certificate",
+      "RadioProof.Baseline.layer5_int32_safe",
+      "RadioProof.Baseline.layer5_width_safe",
+      "RadioProof.Baseline.layer5_interval"
+    ],
+    "T6.4": {
+      "conv1": {
+        "theorem": "RadioProof.Baseline.layer1_requant_int64_safe",
+        "lo": -93375474960052,
+        "hi": 90374512130798,
+        "M": 1275377318
+      },
+      "conv2": {
+        "theorem": "RadioProof.Baseline.layer2_requant_int64_safe",
+        "lo": -750455918301240,
+        "hi": 597534131324856,
+        "M": 1730197626
+      },
+      "conv3": {
+        "theorem": "RadioProof.Baseline.layer3_requant_int64_safe",
+        "lo": -291851764031868,
+        "hi": 332875180844484,
+        "M": 1360373286
+      },
+      "dense1": {
+        "theorem": "RadioProof.Baseline.layer4_requant_int64_safe",
+        "lo": -1307828698624746,
+        "hi": 1079891010627384,
+        "M": 1808426461
+      }
+    },
+    "T6.5": {
+      "count": 33,
+      "dependencies": {
+        "RadioProof.term_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_sum_mem_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.prefix_enclosed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.check_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.interval_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.layer_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.requant_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer1_certificate": [],
+        "RadioProof.Baseline.layer1_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer1_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer1_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer1_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer2_certificate": [],
+        "RadioProof.Baseline.layer2_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer2_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer2_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer2_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer3_certificate": [],
+        "RadioProof.Baseline.layer3_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer3_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer3_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer3_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer4_certificate": [],
+        "RadioProof.Baseline.layer4_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer4_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer4_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer4_requant_int64_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer5_certificate": [],
+        "RadioProof.Baseline.layer5_int32_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer5_width_safe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer5_interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "RadioProof.Baseline.layer1_witness": [
+          "propext",
+          "Classical.choice"
+        ],
+        "RadioProof.Baseline.layer3_tamper_rejected": []
+      }
+    },
+    "T6.6": [
+      "Main.lean",
+      "RadioProof.lean",
+      "RadioProof/Bounds.lean",
+      "RadioProof/Check.lean",
+      "RadioProof/Defs.lean",
+      "RadioProof/Model/Baseline.lean",
+      "RadioProof/Net.lean",
+      "RadioProof/Proofs/Baseline.lean",
+      "lakefile.lean"
+    ],
+    "T6.7": {
+      "lean": {
+        "conv1": 18,
+        "conv2": 20,
+        "conv3": 19,
+        "dense1": 21,
+        "dense2": 18
+      },
+      "python": {
+        "conv1": {
+          "lo": -73214,
+          "hi": 70861,
+          "bits": 18,
+          "box": [
+            -128,
+            127
+          ],
+          "multiplier": 1275377318,
+          "observed_abs_prefix": 55021
+        },
+        "conv2": {
+          "lo": -433740,
+          "hi": 345356,
+          "bits": 20,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1730197626,
+          "observed_abs_prefix": 134601
+        },
+        "conv3": {
+          "lo": -214538,
+          "hi": 244694,
+          "bits": 19,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1360373286,
+          "observed_abs_prefix": 42159
+        },
+        "dense1": {
+          "lo": -723186,
+          "hi": 597144,
+          "bits": 21,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": 1808426461,
+          "observed_abs_prefix": 151928
+        },
+        "dense2": {
+          "lo": -67241,
+          "hi": 32740,
+          "bits": 18,
+          "box": [
+            0,
+            127
+          ],
+          "multiplier": null,
+          "observed_abs_prefix": 19504
+        }
+      }
+    },
+    "T6.8": {
+      "channel": 12,
+      "position": 2,
+      "window": [
+        127,
+        127,
+        127,
+        127,
+        -128,
+        127,
+        127,
+        -128,
+        -128,
+        -128
+      ],
+      "target": -73214,
+      "bits": 18,
+      "narrow_bits": 17,
+      "wrapped": 57858,
+      "first_overflow": 10,
+      "reached": -73214
+    },
+    "T6.9": {
+      "layer": "conv3",
+      "channel": 8,
+      "index": 25,
+      "before": 0,
+      "after": 138,
+      "bits": 19,
+      "damaged_width": 20,
+      "damaged_high": 262220
+    }
+  }
+}

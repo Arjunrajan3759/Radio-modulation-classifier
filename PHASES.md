@@ -68,7 +68,7 @@ Order is chosen to de-risk early: the full train-to-proof pipeline runs on the *
 - **Exit criterion:** T5.* pass.
 
 ## Phase 6 — Lean overflow proof on the baseline model
-- [ ] done
+- [x] done
 - **Goal:** the full proof pipeline, end to end, on the unpruned model.
 - **Tasks:**
   - Prove the generic theorems of SPECS section 7 (once, for arbitrary weights).

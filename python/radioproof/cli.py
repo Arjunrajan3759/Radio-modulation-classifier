@@ -12,6 +12,11 @@ def main() -> None:
     for name in ("verify-data", "prepare", "train", "prune", "export", "bounds", "report"):
         commands.add_parser(name)
     args = parser.parse_args()
+    if args.command == "bounds":
+        from .bounds import generate_proofs
+
+        print(json.dumps(generate_proofs(), indent=2))
+        return
     if args.command == "export-lean":
         from .export import export_lean
 
